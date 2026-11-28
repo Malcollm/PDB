@@ -8,8 +8,8 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 
 KICAD_CLI="${KICAD_CLI:-C:/Program Files/KiCad/10.0/bin/kicad-cli.exe}"
-PCB=Main_PDB.kicad_pcb
-SCH=Main_PDB.kicad_sch
+PCB=KiCad/Rev1/Main_PDB.kicad_pcb
+SCH=KiCad/Rev1/Main_PDB.kicad_sch
 OUT=images
 
 do_pcb=0

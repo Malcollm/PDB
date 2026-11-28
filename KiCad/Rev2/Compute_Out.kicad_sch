@@ -1,0 +1,75 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "3cb3ea67-c052-47eb-b639-33e06432f128")
+	(paper "A4")
+	(title_block
+		(title "WiscoHumanoids Power Distribution Board")
+		(date "2026-11-28")
+		(rev "2")
+		(company "WiscoHumanoids")
+	)
+	(lib_symbols)
+	(text "Reference designators on this sheet: 601-699"
+		(exclude_from_sim no)
+		(at 25.4 17.78 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "782ed619-bfbe-46e3-aacd-2fc4a11a7b97")
+	)
+	(no_connect
+		(at 63.5 76.2)
+		(uuid "8e30537d-666a-4603-ac54-7b0a9e2b1bc2")
+	)
+	(no_connect
+		(at 63.5 63.5)
+		(uuid "9f90ad9a-1470-4e6f-9f4a-6ee366481684")
+	)
+	(wire
+		(pts
+			(xy 50.8 76.2) (xy 63.5 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "86c6e25c-1b32-494e-ac48-cfafda93693d")
+	)
+	(wire
+		(pts
+			(xy 50.8 63.5) (xy 63.5 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8bed940b-3018-4df2-86f9-5caeb652674f")
+	)
+	(hierarchical_label "48V_MAIN"
+		(shape input)
+		(at 50.8 63.5 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "807d1f5e-fe66-4bfb-8f59-a2ee498efc96")
+	)
+	(hierarchical_label "Com_cur"
+		(shape output)
+		(at 50.8 76.2 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "9572395d-7a25-4477-ac13-a01eeaae2744")
+	)
+)

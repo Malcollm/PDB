@@ -1,0 +1,99 @@
+(footprint "NetTie_AGND_PGND_VIA"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -0.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "3fbcd531-ce60-4943-bf4c-b44be9d8314d")
+		(effects
+			(font
+				(size 0.3 0.3)
+				(thickness 0.03)
+			)
+		)
+	)
+	(property "Value" "NetTie_AGND_PGND_VIA"
+		(at 0 1.66 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "9a692aad-6ee3-492a-8579-a5cc9ac5c72b")
+		(effects
+			(font
+				(size 0.3 0.3)
+				(thickness 0.05)
+				(bold yes)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5aba6fe0-02bc-4ed2-82c8-d29845d2d664")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0a7c5cc9-f54c-46d6-b951-ca4f11e9aefd")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(net_tie_pad_groups "1, 2")
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_text user "${REFERENCE}"
+		(at 0 2.2 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "1273691d-8628-4f78-ba90-499c20b3295d")
+		(effects
+			(font
+				(size 0.3 0.3)
+				(thickness 0.05)
+			)
+		)
+	)
+	(pad "1" smd custom
+		(at 0 0)
+		(size 0.6 0.6)
+		(layers "F.Cu")
+		(thermal_bridge_angle 90)
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_line
+				(start 0 0)
+				(end 0 1)
+				(width 0.2)
+			)
+		)
+		(uuid "b9c80aa0-0f44-4151-840c-63248a17c72d")
+	)
+	(pad "2" thru_hole circle
+		(at 0 1)
+		(size 0.6 0.6)
+		(drill 0.3)
+		(layers "*.Cu")
+		(remove_unused_layers no)
+		(uuid "b51dc019-b97f-4b14-8cd4-88637de3c538")
+	)
+	(embedded_fonts no)
+)

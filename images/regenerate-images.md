@@ -6,10 +6,10 @@ clone with `git config core.hooksPath images/hooks`.
 
 The hook only rebuilds what the commit actually affects:
 
-| Staged change      | Rebuilt                                            |
-| ------------------ | -------------------------------------------------- |
-| `Main_PDB.kicad_pcb` | `board-iso.png`, `board-top.png`, `layer-*.svg`   |
-| `*.kicad_sch`        | `schematic.pdf`                                   |
+| Staged change                   | Rebuilt                                          |
+| ------------------------------- | ------------------------------------------------ |
+| `KiCad/Rev1/Main_PDB.kicad_pcb` | `board-iso.png`, `board-top.png`, `layer-*.svg`  |
+| `KiCad/Rev1/*.kicad_sch`        | `schematic.pdf`                                  |
 
 To rebuild by hand, run `./images/regenerate.sh` for everything, or narrow it
 with `./images/regenerate.sh pcb` / `./images/regenerate.sh sch`. Set

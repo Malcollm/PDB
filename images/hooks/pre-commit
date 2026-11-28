@@ -16,8 +16,8 @@ cd "$ROOT"
 staged="$(git diff --cached --name-only --diff-filter=ACM)"
 
 targets=()
-if grep -Eq '^[^/]+\.kicad_pcb$' <<<"$staged"; then targets+=(pcb); fi
-if grep -Eq '^[^/]+\.kicad_sch$' <<<"$staged"; then targets+=(sch); fi
+if grep -Eq '^KiCad/Rev1/[^/]+\.kicad_pcb$' <<<"$staged"; then targets+=(pcb); fi
+if grep -Eq '^KiCad/Rev1/[^/]+\.kicad_sch$' <<<"$staged"; then targets+=(sch); fi
 if [ "${#targets[@]}" -eq 0 ]; then exit 0; fi
 
 KICAD_CLI="${KICAD_CLI:-C:/Program Files/KiCad/10.0/bin/kicad-cli.exe}"

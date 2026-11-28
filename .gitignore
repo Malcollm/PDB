@@ -8,14 +8,15 @@ fp-info-cache
 .history_trim/
 
 # Plot and fabrication outputs
-# (production/ holds the Rev 1 outputs that were ordered and stays tracked)
-/gerbers/
-/plots/
-/drill/
-/output/
-/jlcpcb/
-/bom/
-/Main_PDB.csv
+# (KiCad/Rev1/production/ holds the Rev 1 outputs that were ordered and stays tracked)
+KiCad/*/gerbers/
+KiCad/*/plots/
+KiCad/*/drill/
+KiCad/*/output/
+KiCad/*/jlcpcb/
+KiCad/*/bom/
+KiCad/Rev1/Main_PDB.csv
+KiCad/Rev2/PDB_Rev2.csv
 
 # Unused personal libraries
 *[Yy]ates*
