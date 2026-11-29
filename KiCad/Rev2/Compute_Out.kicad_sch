@@ -50,7 +50,7 @@
 		)
 		(uuid "8bed940b-3018-4df2-86f9-5caeb652674f")
 	)
-	(hierarchical_label "48V_MAIN"
+	(hierarchical_label "48V_FUSE"
 		(shape input)
 		(at 50.8 63.5 180)
 		(effects

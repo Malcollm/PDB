@@ -771,6 +771,14 @@
 		(color 0 0 0 0)
 		(uuid "2be0d5c7-e2ed-44b1-930f-530624a216d8")
 	)
+	(no_connect
+		(at 147.32 81.28)
+		(uuid "7bc26ca9-19ef-4bfa-8802-77dbedd4d850")
+	)
+	(no_connect
+		(at 147.32 93.98)
+		(uuid "bf3475c5-dd85-42eb-b4a1-4ea294e08ab3")
+	)
 	(wire
 		(pts
 			(xy 147.32 88.9) (xy 124.46 88.9)
@@ -833,16 +841,6 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 93.98) (xy 147.32 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c9d4fd5d-2bbf-4748-b5c5-e640215714bb")
-	)
-	(wire
-		(pts
 			(xy 63.5 130.81) (xy 73.66 130.81)
 		)
 		(stroke
@@ -860,16 +858,6 @@
 			(type default)
 		)
 		(uuid "e7a553d8-86e8-497f-a9dd-348ea8e2466c")
-	)
-	(wire
-		(pts
-			(xy 147.32 81.28) (xy 124.46 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e9ba7774-33b9-484e-90df-202cb304bca4")
 	)
 	(wire
 		(pts
@@ -891,6 +879,16 @@
 		)
 		(uuid "fd6fef51-15ad-49e0-a325-13dd02b4aefb")
 	)
+	(label "PRECH_SENSE"
+		(at 73.66 130.81 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9bbddb9d-887f-4e6e-a33e-360340ceb126")
+	)
 	(hierarchical_label "ACT4_curr"
 		(shape input)
 		(at 124.46 91.44 180)
@@ -901,17 +899,6 @@
 			(justify right)
 		)
 		(uuid "1ca7a534-5d0f-4a6b-9a3c-8335714ab4fb")
-	)
-	(hierarchical_label "Main_curr"
-		(shape input)
-		(at 124.46 93.98 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "3b6fae86-174c-40e1-9bde-4dcd78b17568")
 	)
 	(hierarchical_label "Com_cur"
 		(shape input)
@@ -924,18 +911,7 @@
 		)
 		(uuid "512c3d10-14d7-4f0f-8a94-71c81d561ebb")
 	)
-	(hierarchical_label "Act_rail_curr"
-		(shape input)
-		(at 124.46 81.28 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "61633a56-d987-4091-9fef-7832aa4758ef")
-	)
-	(hierarchical_label "48V_PRECH"
+	(hierarchical_label "48V_MAIN"
 		(shape input)
 		(at 63.5 120.65 0)
 		(effects
@@ -945,17 +921,6 @@
 			(justify left)
 		)
 		(uuid "6592bcef-6781-42f3-a079-c4a013738233")
-	)
-	(hierarchical_label "PRECH_SENSE"
-		(shape output)
-		(at 73.66 130.81 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "8916e418-fc0e-42d8-92f7-37059a72bc75")
 	)
 	(hierarchical_label "ACT2_curr"
 		(shape input)

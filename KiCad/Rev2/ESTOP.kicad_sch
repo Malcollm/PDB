@@ -3182,16 +3182,6 @@
 	)
 	(wire
 		(pts
-			(xy 29.21 62.23) (xy 35.56 62.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "576c3612-f644-411a-9f50-f3a15df50168")
-	)
-	(wire
-		(pts
 			(xy 184.15 114.3) (xy 184.15 134.62)
 		)
 		(stroke
@@ -3640,6 +3630,16 @@
 		)
 		(uuid "21cf7b6e-007b-476b-9a0c-2df718cb9e03")
 	)
+	(label "12V_BIAS"
+		(at 116.84 182.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "24ba6ca6-3199-4f72-8500-e81409311349")
+	)
 	(label "ESTOP_FB"
 		(at 242.57 62.23 0)
 		(effects
@@ -3740,16 +3740,15 @@
 		)
 		(uuid "d2f91561-3ef0-41fe-b88c-e52dfa6164c9")
 	)
-	(hierarchical_label "48V_FUSE"
-		(shape input)
-		(at 29.21 62.23 180)
+	(label "12V_BIAS"
+		(at 48.26 85.09 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify right bottom)
 		)
-		(uuid "110f1e91-c960-404d-92ee-077552a088e9")
+		(uuid "dfcfa41e-df18-4b67-99a7-dfec70ac8f54")
 	)
 	(hierarchical_label "48V_ESTOP"
 		(shape output)
@@ -3761,28 +3760,6 @@
 			(justify left)
 		)
 		(uuid "569ac8c2-c44f-4b9e-a902-a6a9c2847a6f")
-	)
-	(hierarchical_label "12V_BIAS"
-		(shape output)
-		(at 48.26 85.09 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "6574a0f4-421e-41d1-80fa-985f1c57bf46")
-	)
-	(hierarchical_label "12V_BIAS"
-		(shape output)
-		(at 116.84 182.88 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "c8c61060-a8fc-4140-be00-fb8772b2d8b2")
 	)
 	(hierarchical_label "48V_MAIN"
 		(shape input)
