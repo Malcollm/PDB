@@ -872,6 +872,16 @@
 		)
 		(uuid "af13dd8c-e8db-4df0-87b1-add29613dbd8")
 	)
+	(text "TEST\n"
+		(exclude_from_sim no)
+		(at 185.928 33.528 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "c0caed28-3085-4061-913b-9577fd10b144")
+	)
 	(junction
 		(at 63.5 99.06)
 		(diameter 0)
