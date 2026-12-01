@@ -13,7 +13,7 @@
 	(lib_symbols)
 	(text "Reference designators on this sheet: 601-699"
 		(exclude_from_sim no)
-		(at 25.4 17.78 0)
+		(at 18.034 23.622 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21,6 +21,16 @@
 			(justify left)
 		)
 		(uuid "782ed619-bfbe-46e3-aacd-2fc4a11a7b97")
+	)
+	(text "Compute Out"
+		(exclude_from_sim no)
+		(at 29.21 19.05 0)
+		(effects
+			(font
+				(size 2.286 2.286)
+			)
+		)
+		(uuid "c5023704-48a6-4723-8210-8deac4e62aa2")
 	)
 	(no_connect
 		(at 63.5 76.2)

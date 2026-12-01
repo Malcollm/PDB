@@ -2783,7 +2783,7 @@
 	)
 	(text "Reference designators on this sheet: 401-499"
 		(exclude_from_sim no)
-		(at 25.4 17.78 0)
+		(at 15.494 24.13 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2805,7 +2805,7 @@
 	)
 	(text "ESTOP "
 		(exclude_from_sim no)
-		(at 30.988 25.146 0)
+		(at 28.194 19.05 0)
 		(effects
 			(font
 				(size 5.08 5.08)

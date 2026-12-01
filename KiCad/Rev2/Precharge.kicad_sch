@@ -3498,7 +3498,7 @@
 	)
 	(text "Reference designators on this sheet: 301-399"
 		(exclude_from_sim no)
-		(at 25.4 17.78 0)
+		(at 16.51 21.844 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3509,7 +3509,7 @@
 	)
 	(text "Pre Charge"
 		(exclude_from_sim no)
-		(at 86.868 25.908 0)
+		(at 25.908 17.78 0)
 		(effects
 			(font
 				(size 2.286 2.286)

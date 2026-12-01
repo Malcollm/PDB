@@ -754,9 +754,19 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "ADC"
+		(exclude_from_sim no)
+		(at 20.066 18.034 0)
+		(effects
+			(font
+				(size 1.905 1.905)
+			)
+		)
+		(uuid "340d4c38-b614-4d18-9d38-d3523677665d")
+	)
 	(text "Reference designators on this sheet: 801-899"
 		(exclude_from_sim no)
-		(at 25.4 17.78 0)
+		(at 16.764 23.368 0)
 		(effects
 			(font
 				(size 1.27 1.27)

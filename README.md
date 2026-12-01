@@ -264,7 +264,7 @@ Results are written to the SPICE output log as `.meas` values, including pass/fa
 | `KiCad/Rev1/Main_PDB.kicad_dru` | Custom design rules (JLCPCB 6-layer, 2 oz outer copper limits, net-tie exceptions) |
 | `KiCad/Rev1/Footprints.pretty/`, `Symbols/`, `3d Models/` | Rev 1 project libraries and 3D models |
 | `KiCad/Rev1/production/` | Rev 1 manufacturing outputs: gerbers (`PDB_PCB.zip`), BOM, pick-and-place, IPC netlist |
-| `KiCad/Rev2/` | Rev 2 in progress: hierarchical `PDB_Rev2` project, its own copy of the libraries, and `rev1_to_rev2_refs.csv` mapping Rev 1 reference designators to Rev 2 |
+| `KiCad/Rev2/` | Rev 2 in progress: hierarchical `PDB_Rev2` project, and its own copy of the libraries |
 | `images/` | Board renders, layer SVGs and schematic PDF, regenerated from the Rev 1 design files (see [`images/regenerate-images.md`](images/regenerate-images.md)) |
 | `LTspice Simulations/` | Precharge and regen protection simulations |
 
