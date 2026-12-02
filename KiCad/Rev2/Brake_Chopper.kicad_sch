@@ -2036,40 +2036,22 @@
 		(uuid "d4cea6a2-9bd0-4294-a741-8c85851ba173")
 	)
 	(junction
-		(at 227.33 128.27)
+		(at 217.17 128.27)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "03be2ca5-7f04-4fdb-a83b-1180038a8fdf")
 	)
 	(junction
-		(at 247.65 140.97)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0d999de0-d6a0-451a-8100-a3b0c43badf2")
-	)
-	(junction
-		(at 207.01 128.27)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1197496c-3c7f-4fa9-a731-d3fe283345c9")
-	)
-	(junction
 		(at 237.49 140.97)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "1a9bce8a-1fa4-4626-9144-a5a609b45bb2")
+		(uuid "0d999de0-d6a0-451a-8100-a3b0c43badf2")
 	)
 	(junction
 		(at 205.74 77.47)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1b233d79-4543-4011-a0c4-222c5702a428")
-	)
-	(junction
-		(at 207.01 140.97)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2e267b15-f83f-49e5-b8f2-fbac9ac81fdb")
 	)
 	(junction
 		(at 54.61 49.53)
@@ -2081,13 +2063,7 @@
 		(at 217.17 140.97)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "552607e8-87e6-416b-bba8-d50088c8afa3")
-	)
-	(junction
-		(at 227.33 140.97)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5ecd2ad4-35a9-4d3d-8b76-df7aa6cc0545")
+		(uuid "569966bd-da8a-4018-948e-853e3a4f7ab1")
 	)
 	(junction
 		(at 153.67 38.1)
@@ -2126,19 +2102,19 @@
 		(uuid "928f7521-bb26-41b6-a549-c4cb7346b3f7")
 	)
 	(junction
-		(at 217.17 128.27)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "936b4c68-2e6c-4e9e-b106-a06f8e51485e")
-	)
-	(junction
 		(at 195.58 77.47)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "964caca6-8135-4203-9eee-8bfc43c5c7d4")
 	)
 	(junction
-		(at 237.49 128.27)
+		(at 227.33 140.97)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a21a9e9b-b9cd-416e-ba9f-888622640711")
+	)
+	(junction
+		(at 227.33 128.27)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a49bcc0a-55fe-4789-a66b-2570b1d22dcb")
@@ -2173,23 +2149,13 @@
 	)
 	(wire
 		(pts
-			(xy 227.33 138.43) (xy 227.33 140.97)
+			(xy 217.17 138.43) (xy 217.17 140.97)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "04d3cbb7-e7e9-4854-9c51-0b690868d721")
-	)
-	(wire
-		(pts
-			(xy 217.17 128.27) (xy 207.01 128.27)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0540cee6-f3d5-4c34-9ba7-0a781fcef55c")
 	)
 	(wire
 		(pts
@@ -2203,16 +2169,6 @@
 	)
 	(wire
 		(pts
-			(xy 207.01 140.97) (xy 217.17 140.97)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0ca36cac-1199-410c-86f4-80306d51129d")
-	)
-	(wire
-		(pts
 			(xy 222.25 85.09) (xy 222.25 86.36)
 		)
 		(stroke
@@ -2220,6 +2176,16 @@
 			(type default)
 		)
 		(uuid "18d15fe6-afae-420a-ba41-3e99d81e23e8")
+	)
+	(wire
+		(pts
+			(xy 227.33 140.97) (xy 217.17 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "21e4beff-1a50-44cb-ab6b-4ca5536afd94")
 	)
 	(wire
 		(pts
@@ -2273,6 +2239,16 @@
 	)
 	(wire
 		(pts
+			(xy 237.49 140.97) (xy 227.33 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2c845cfa-65a3-4145-a67f-54e9c6c9291c")
+	)
+	(wire
+		(pts
 			(xy 181.61 72.39) (xy 184.15 72.39)
 		)
 		(stroke
@@ -2283,17 +2259,7 @@
 	)
 	(wire
 		(pts
-			(xy 237.49 140.97) (xy 247.65 140.97)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2e18fa38-bea0-458d-98d5-978c13c35c1a")
-	)
-	(wire
-		(pts
-			(xy 207.01 128.27) (xy 207.01 125.73)
+			(xy 217.17 128.27) (xy 217.17 125.73)
 		)
 		(stroke
 			(width 0)
@@ -2303,7 +2269,7 @@
 	)
 	(wire
 		(pts
-			(xy 247.65 128.27) (xy 237.49 128.27)
+			(xy 237.49 128.27) (xy 227.33 128.27)
 		)
 		(stroke
 			(width 0)
@@ -2353,7 +2319,7 @@
 	)
 	(wire
 		(pts
-			(xy 227.33 128.27) (xy 227.33 130.81)
+			(xy 217.17 128.27) (xy 217.17 130.81)
 		)
 		(stroke
 			(width 0)
@@ -2413,7 +2379,7 @@
 	)
 	(wire
 		(pts
-			(xy 237.49 138.43) (xy 237.49 140.97)
+			(xy 227.33 138.43) (xy 227.33 140.97)
 		)
 		(stroke
 			(width 0)
@@ -2423,7 +2389,7 @@
 	)
 	(wire
 		(pts
-			(xy 247.65 138.43) (xy 247.65 140.97)
+			(xy 237.49 138.43) (xy 237.49 140.97)
 		)
 		(stroke
 			(width 0)
@@ -2440,16 +2406,6 @@
 			(type default)
 		)
 		(uuid "617bc4bb-41bb-4c3a-a6fc-d72aa5345abd")
-	)
-	(wire
-		(pts
-			(xy 217.17 128.27) (xy 217.17 130.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "620990dc-962d-4c74-bfc8-3f6ca9393fd8")
 	)
 	(wire
 		(pts
@@ -2493,16 +2449,6 @@
 	)
 	(wire
 		(pts
-			(xy 217.17 138.43) (xy 217.17 140.97)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "781f6130-11ce-460f-8873-6ac708bc9bb0")
-	)
-	(wire
-		(pts
 			(xy 153.67 39.37) (xy 153.67 38.1)
 		)
 		(stroke
@@ -2543,7 +2489,7 @@
 	)
 	(wire
 		(pts
-			(xy 247.65 140.97) (xy 262.89 140.97)
+			(xy 237.49 140.97) (xy 252.73 140.97)
 		)
 		(stroke
 			(width 0)
@@ -2573,16 +2519,6 @@
 	)
 	(wire
 		(pts
-			(xy 217.17 140.97) (xy 237.49 140.97)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "98f4e7e4-f46e-4c90-b8e4-c026c3f99128")
-	)
-	(wire
-		(pts
 			(xy 176.53 43.18) (xy 180.34 43.18)
 		)
 		(stroke
@@ -2603,23 +2539,13 @@
 	)
 	(wire
 		(pts
-			(xy 237.49 128.27) (xy 237.49 130.81)
+			(xy 227.33 128.27) (xy 227.33 130.81)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "9eaaace6-3327-44e8-b98b-05bf910c5cee")
-	)
-	(wire
-		(pts
-			(xy 207.01 128.27) (xy 207.01 130.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a0234022-d0c8-418f-9fc5-0ff8c072cc3e")
 	)
 	(wire
 		(pts
@@ -2663,7 +2589,7 @@
 	)
 	(wire
 		(pts
-			(xy 237.49 128.27) (xy 227.33 128.27)
+			(xy 227.33 128.27) (xy 217.17 128.27)
 		)
 		(stroke
 			(width 0)
@@ -2893,16 +2819,6 @@
 	)
 	(wire
 		(pts
-			(xy 207.01 138.43) (xy 207.01 140.97)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e69bcfcb-34b2-45d9-80f8-4461c722670d")
-	)
-	(wire
-		(pts
 			(xy 176.53 55.88) (xy 180.34 55.88)
 		)
 		(stroke
@@ -2910,16 +2826,6 @@
 			(type default)
 		)
 		(uuid "eda30046-f834-45c1-98e2-bfed92e86c67")
-	)
-	(wire
-		(pts
-			(xy 227.33 128.27) (xy 217.17 128.27)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f50633db-6c10-4377-9f0d-8259e0af398d")
 	)
 	(wire
 		(pts
@@ -2943,7 +2849,7 @@
 	)
 	(wire
 		(pts
-			(xy 247.65 130.81) (xy 247.65 128.27)
+			(xy 237.49 130.81) (xy 237.49 128.27)
 		)
 		(stroke
 			(width 0)
@@ -2972,12 +2878,12 @@
 		(uuid "04bb2ac6-97ba-4f97-aef1-09e8a8614359")
 	)
 	(label "D_R_OUT"
-		(at 207.01 125.73 0)
+		(at 217.17 125.73 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "42f207c3-a8b4-415f-945d-0360e33148b8")
 	)
@@ -3074,7 +2980,7 @@
 	)
 	(hierarchical_label "48V_ESTOP"
 		(shape input)
-		(at 262.89 140.97 0)
+		(at 252.73 140.97 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3346,7 +3252,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 227.33 148.59 0)
+		(at 237.49 148.59 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3356,7 +3262,7 @@
 		(dnp no)
 		(uuid "2bbe515d-7a78-4127-9441-f007cd271a3e")
 		(property "Reference" "#PWR0516"
-			(at 227.33 154.94 0)
+			(at 237.49 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3367,7 +3273,7 @@
 			)
 		)
 		(property "Value" "PGND"
-			(at 224.536 153.416 0)
+			(at 234.696 153.416 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3378,7 +3284,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 227.33 148.59 0)
+			(at 237.49 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3389,7 +3295,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 227.33 148.59 0)
+			(at 237.49 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3400,7 +3306,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 227.33 148.59 0)
+			(at 237.49 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3730,90 +3636,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 217.17 134.62 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3615b8f4-e785-408c-9d93-09986421d671")
-		(property "Reference" "R512"
-			(at 219.71 133.3499 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "4.7R"
-			(at 219.71 135.8899 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Footprints:TO-247_LTO_VIS"
-			(at 215.392 134.62 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.vishay.com/docs/50051/lto100.pdf"
-			(at 217.17 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Dump resistor, Vishay LTO100F4R700JTE3, 5%, 100 W on heatsink, TO-247"
-			(at 217.17 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "5a4ba26a-ef3e-4015-8221-8fc5688c4c0c")
-		)
-		(pin "1"
-			(uuid "66ab60da-3649-40a2-827b-a0d771bb2328")
-		)
-		(instances
-			(project "PDB_Rev2"
-				(path "/a4640194-97ce-4304-9566-7b37885dd972/a6278eb5-9820-489a-a4b5-bcc766c48ee2"
-					(reference "R512")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:D")
-		(at 247.65 134.62 270)
+		(at 237.49 134.62 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -3825,7 +3649,7 @@
 		(fields_autoplaced yes)
 		(uuid "3686a817-f912-41b6-907b-08b0e0308e79")
 		(property "Reference" "D501"
-			(at 250.19 135.8901 90)
+			(at 240.03 135.8901 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3836,7 +3660,7 @@
 			)
 		)
 		(property "Value" "ES3D"
-			(at 250.19 133.3501 90)
+			(at 240.03 133.3501 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3847,7 +3671,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SMC"
-			(at 247.65 134.62 0)
+			(at 237.49 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3858,7 +3682,7 @@
 			)
 		)
 		(property "Datasheet" "https://diotec.com/request/datasheet/es3a.pdf"
-			(at 247.65 134.62 0)
+			(at 237.49 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3869,7 +3693,7 @@
 			)
 		)
 		(property "Description" "Dump resistor freewheel diode, 200 V 3 A ultrafast"
-			(at 247.65 134.62 0)
+			(at 237.49 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3880,7 +3704,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 247.65 134.62 0)
+			(at 237.49 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3891,7 +3715,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 247.65 134.62 0)
+			(at 237.49 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3902,7 +3726,7 @@
 			)
 		)
 		(property "LCSC" "C212743"
-			(at 247.65 134.62 0)
+			(at 237.49 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4007,7 +3831,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 207.01 148.59 0)
+		(at 217.17 148.59 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4017,7 +3841,7 @@
 		(dnp no)
 		(uuid "453a37ba-9b82-4964-a814-1f86228d501a")
 		(property "Reference" "#PWR0517"
-			(at 207.01 154.94 0)
+			(at 217.17 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4028,7 +3852,7 @@
 			)
 		)
 		(property "Value" "PGND"
-			(at 204.216 153.416 0)
+			(at 214.376 153.416 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4039,7 +3863,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 207.01 148.59 0)
+			(at 217.17 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4050,7 +3874,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 207.01 148.59 0)
+			(at 217.17 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4061,7 +3885,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 207.01 148.59 0)
+			(at 217.17 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4188,90 +4012,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 207.01 134.62 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "4f101ffa-0923-49b4-8526-1df28b212f4c")
-		(property "Reference" "R513"
-			(at 209.55 133.3499 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "4.7R"
-			(at 209.55 135.8899 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Footprints:TO-247_LTO_VIS"
-			(at 205.232 134.62 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.vishay.com/docs/50051/lto100.pdf"
-			(at 207.01 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Dump resistor, Vishay LTO100F4R700JTE3, 5%, 100 W on heatsink, TO-247"
-			(at 207.01 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "d7b10705-5b04-4734-8ce4-be115b432044")
-		)
-		(pin "1"
-			(uuid "3b0ff94e-d60a-4f74-b0ce-f06a38842309")
-		)
-		(instances
-			(project "PDB_Rev2"
-				(path "/a4640194-97ce-4304-9566-7b37885dd972/a6278eb5-9820-489a-a4b5-bcc766c48ee2"
-					(reference "R513")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
-		(at 227.33 144.78 0)
+		(at 237.49 144.78 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4281,7 +4023,7 @@
 		(dnp no)
 		(uuid "572d1a3c-864f-4c18-af7f-026ef00a7eb6")
 		(property "Reference" "C506"
-			(at 231.14 143.51 0)
+			(at 241.3 143.51 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4292,7 +4034,7 @@
 			)
 		)
 		(property "Value" "4.7uF"
-			(at 231.14 146.05 0)
+			(at 241.3 146.05 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4303,7 +4045,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
-			(at 228.2952 148.59 0)
+			(at 238.4552 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4314,7 +4056,7 @@
 			)
 		)
 		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/a99e0252a05e00d2f66d6d299a8ef975.pdf?productCode=C381466"
-			(at 227.33 144.78 0)
+			(at 237.49 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4325,7 +4067,7 @@
 			)
 		)
 		(property "Description" "Brake chopper local bus decoupling, 100 V"
-			(at 227.33 144.78 0)
+			(at 237.49 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4336,7 +4078,7 @@
 			)
 		)
 		(property "Voltage" "100V"
-			(at 227.33 144.78 90)
+			(at 237.49 144.78 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4347,7 +4089,7 @@
 			)
 		)
 		(property "LCSC" "C381466"
-			(at 227.33 144.78 90)
+			(at 237.49 144.78 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4374,7 +4116,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 237.49 134.62 0)
+		(at 227.33 134.62 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4385,7 +4127,7 @@
 		(fields_autoplaced yes)
 		(uuid "676556e4-3fbe-4bd9-b88d-e0c4df93eaa0")
 		(property "Reference" "R510"
-			(at 240.03 133.3499 0)
+			(at 229.87 133.3499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4396,7 +4138,7 @@
 			)
 		)
 		(property "Value" "4.7R"
-			(at 240.03 135.8899 0)
+			(at 229.87 135.8899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4407,7 +4149,7 @@
 			)
 		)
 		(property "Footprint" "Footprints:TO-247_LTO_VIS"
-			(at 235.712 134.62 90)
+			(at 225.552 134.62 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4418,7 +4160,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.vishay.com/docs/50051/lto100.pdf"
-			(at 237.49 134.62 0)
+			(at 227.33 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4429,7 +4171,7 @@
 			)
 		)
 		(property "Description" "Dump resistor, Vishay LTO100F4R700JTE3, 5%, 100 W on heatsink, TO-247"
-			(at 237.49 134.62 0)
+			(at 227.33 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5025,7 +4767,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 227.33 134.62 0)
+		(at 217.17 134.62 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5036,7 +4778,7 @@
 		(fields_autoplaced yes)
 		(uuid "89496c6d-c035-4cff-a374-0e54f57e075e")
 		(property "Reference" "R511"
-			(at 229.87 133.3499 0)
+			(at 219.71 133.3499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5047,7 +4789,7 @@
 			)
 		)
 		(property "Value" "4.7R"
-			(at 229.87 135.8899 0)
+			(at 219.71 135.8899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5058,7 +4800,7 @@
 			)
 		)
 		(property "Footprint" "Footprints:TO-247_LTO_VIS"
-			(at 225.552 134.62 90)
+			(at 215.392 134.62 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5069,7 +4811,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.vishay.com/docs/50051/lto100.pdf"
-			(at 227.33 134.62 0)
+			(at 217.17 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5080,7 +4822,7 @@
 			)
 		)
 		(property "Description" "Dump resistor, Vishay LTO100F4R700JTE3, 5%, 100 W on heatsink, TO-247"
-			(at 227.33 134.62 0)
+			(at 217.17 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6481,7 +6223,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 207.01 144.78 0)
+		(at 217.17 144.78 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6491,7 +6233,7 @@
 		(dnp no)
 		(uuid "d8e8c569-23bf-45a9-9577-a01d5ba3f957")
 		(property "Reference" "C507"
-			(at 210.82 143.51 0)
+			(at 220.98 143.51 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6502,7 +6244,7 @@
 			)
 		)
 		(property "Value" "4.7uF"
-			(at 210.82 146.05 0)
+			(at 220.98 146.05 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6513,7 +6255,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
-			(at 207.9752 148.59 0)
+			(at 218.1352 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6524,7 +6266,7 @@
 			)
 		)
 		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/a99e0252a05e00d2f66d6d299a8ef975.pdf?productCode=C381466"
-			(at 207.01 144.78 0)
+			(at 217.17 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6535,7 +6277,7 @@
 			)
 		)
 		(property "Description" "Brake chopper local bus decoupling, 100 V"
-			(at 207.01 144.78 0)
+			(at 217.17 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6546,7 +6288,7 @@
 			)
 		)
 		(property "Voltage" "100V"
-			(at 207.01 144.78 90)
+			(at 217.17 144.78 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6557,7 +6299,7 @@
 			)
 		)
 		(property "LCSC" "C381466"
-			(at 207.01 144.78 90)
+			(at 217.17 144.78 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
