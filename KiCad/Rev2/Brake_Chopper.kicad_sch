@@ -2887,16 +2887,6 @@
 		)
 		(uuid "42f207c3-a8b4-415f-945d-0360e33148b8")
 	)
-	(label "DUMP_SENSE"
-		(at 38.1 88.9 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "5d54cabb-c645-43ff-9c2c-42d4d0cc5c23")
-	)
 	(label "DUMP_TRIG"
 		(at 31.75 184.15 0)
 		(effects
@@ -4137,7 +4127,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7R"
+		(property "Value" "2R"
 			(at 229.87 135.8899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4170,7 +4160,7 @@
 				)
 			)
 		)
-		(property "Description" "Dump resistor, Vishay LTO100F4R700JTE3, 5%, 100 W on heatsink, TO-247"
+		(property "Description" "Dump resistor, Vishay LTO100F2R000JTE3, 5%, 100 W on heatsink, TO-247"
 			(at 227.33 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -4788,7 +4778,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7R"
+		(property "Value" "2R"
 			(at 219.71 135.8899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4821,7 +4811,7 @@
 				)
 			)
 		)
-		(property "Description" "Dump resistor, Vishay LTO100F4R700JTE3, 5%, 100 W on heatsink, TO-247"
+		(property "Description" "Dump resistor, Vishay LTO100F2R000JTE3, 5%, 100 W on heatsink, TO-247"
 			(at 217.17 134.62 0)
 			(hide yes)
 			(show_name no)
