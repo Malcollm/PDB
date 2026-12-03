@@ -2,7 +2,7 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid "076fc052-099e-4b98-ab58-ab9a0c1e0b78")
+	(uuid "2d2dbdd2-b1fc-4ce0-b271-d72ae61d39a3")
 	(paper "A4")
 	(lib_symbols
 		(symbol "PDB_ICs:INA296A3IDDFR"
@@ -260,6 +260,17 @@
 			)
 			(embedded_fonts no)
 		)
+	)
+	(hierarchical_label "ACT_CURR"
+		(shape output)
+		(at 229.87 97.79 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "4424888d-5cde-46cb-ac2d-e2cfbb3346f9")
 	)
 	(hierarchical_label "48V_ESTOP"
 		(shape input)

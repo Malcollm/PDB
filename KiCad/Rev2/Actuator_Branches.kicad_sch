@@ -672,26 +672,26 @@
 		(uuid "2d93845b-ce27-46f1-8564-981073b677ee")
 	)
 	(junction
-		(at 135.89 168.91)
+		(at 152.4 168.91)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "52221beb-3666-478d-b20a-6ed3825ab730")
 	)
 	(junction
-		(at 135.89 114.3)
+		(at 152.4 114.3)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "71bb5ffd-2e1b-49a7-a8f3-514889b171b4")
 	)
 	(junction
-		(at 135.89 59.69)
+		(at 152.4 59.69)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "732bc38a-fc2b-4ab3-93af-049070042b43")
 	)
 	(wire
 		(pts
-			(xy 135.89 168.91) (xy 135.89 114.3)
+			(xy 152.4 168.91) (xy 152.4 114.3)
 		)
 		(stroke
 			(width 0)
@@ -701,7 +701,7 @@
 	)
 	(wire
 		(pts
-			(xy 181.61 222.25) (xy 135.89 222.25)
+			(xy 181.61 222.25) (xy 152.4 222.25)
 		)
 		(stroke
 			(width 0)
@@ -711,17 +711,17 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 59.69) (xy 111.76 59.69)
+			(xy 252.73 222.25) (xy 266.7 222.25)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "501d5380-d862-444a-84e3-0ffd03954dab")
+		(uuid "2e4c12d3-c050-44d9-bb56-a5d4020a9f3f")
 	)
 	(wire
 		(pts
-			(xy 135.89 222.25) (xy 135.89 168.91)
+			(xy 152.4 222.25) (xy 152.4 168.91)
 		)
 		(stroke
 			(width 0)
@@ -731,7 +731,17 @@
 	)
 	(wire
 		(pts
-			(xy 181.61 168.91) (xy 135.89 168.91)
+			(xy 252.73 59.69) (xy 266.7 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "91eae3ed-d83a-4f81-b182-a356ad464882")
+	)
+	(wire
+		(pts
+			(xy 181.61 168.91) (xy 152.4 168.91)
 		)
 		(stroke
 			(width 0)
@@ -741,7 +751,17 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 59.69) (xy 135.89 114.3)
+			(xy 252.73 114.3) (xy 266.7 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9ad3e0db-ad58-4cd6-8d62-2cbb7dcc1515")
+	)
+	(wire
+		(pts
+			(xy 152.4 59.69) (xy 152.4 114.3)
 		)
 		(stroke
 			(width 0)
@@ -751,7 +771,7 @@
 	)
 	(wire
 		(pts
-			(xy 181.61 59.69) (xy 135.89 59.69)
+			(xy 181.61 59.69) (xy 152.4 59.69)
 		)
 		(stroke
 			(width 0)
@@ -761,13 +781,33 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 114.3) (xy 181.61 114.3)
+			(xy 152.4 114.3) (xy 181.61 114.3)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "d0381db2-fad4-428b-9b33-e244ee5e3b99")
+	)
+	(wire
+		(pts
+			(xy 111.76 59.69) (xy 152.4 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ebb0748b-ac45-4821-9c76-ea054728d5e2")
+	)
+	(wire
+		(pts
+			(xy 252.73 168.91) (xy 266.7 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f12cfb47-e855-4eb8-8320-aa7cc1510a9a")
 	)
 	(hierarchical_label "48V_ESTOP"
 		(shape input)
@@ -779,6 +819,50 @@
 			(justify right)
 		)
 		(uuid "0f015ab1-4b0c-4139-a0ca-f643f4a1683f")
+	)
+	(hierarchical_label "ACT3_curr"
+		(shape output)
+		(at 266.7 168.91 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6cb7f9d2-15b3-43f8-8946-c2e7daa64889")
+	)
+	(hierarchical_label "ACT1_curr"
+		(shape output)
+		(at 266.7 59.69 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "94ea5c0d-ea2e-4dd7-bc5d-15793c2c2d24")
+	)
+	(hierarchical_label "ACT4_curr"
+		(shape output)
+		(at 266.7 222.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a9f46a85-f621-4433-aef7-fb607d4e2f7b")
+	)
+	(hierarchical_label "ACT2_curr"
+		(shape output)
+		(at 266.7 114.3 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b35222a9-94e8-4e22-bc29-624fd386ff54")
 	)
 	(symbol
 		(lib_id "Device:C")
@@ -1647,6 +1731,16 @@
 				(justify left)
 			)
 		)
+		(pin "ACT_CURR" output
+			(at 252.73 59.69 0)
+			(uuid "ed816de8-b1b1-41f8-ae08-98614db34206")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 		(instances
 			(project "PDB_Rev2"
 				(path "/a4640194-97ce-4304-9566-7b37885dd972/e3395fdf-042b-4aa7-a65e-4d17ba707fe2"
@@ -1701,6 +1795,16 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+		(pin "ACT_CURR" output
+			(at 252.73 114.3 0)
+			(uuid "0693c1e5-bd2e-4672-b549-5ec9a961a89c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances
@@ -1759,6 +1863,16 @@
 				(justify left)
 			)
 		)
+		(pin "ACT_CURR" output
+			(at 252.73 222.25 0)
+			(uuid "83c405a8-7932-4139-ba0a-276aa518a394")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 		(instances
 			(project "PDB_Rev2"
 				(path "/a4640194-97ce-4304-9566-7b37885dd972/e3395fdf-042b-4aa7-a65e-4d17ba707fe2"
@@ -1813,6 +1927,16 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+		(pin "ACT_CURR" output
+			(at 252.73 168.91 0)
+			(uuid "3e978e34-9160-4a88-a0dd-216c29ec5b25")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances
