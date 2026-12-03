@@ -1,0 +1,21 @@
+# KiCad rewrites "used_designators" in the project file whenever parts are added or
+# removed. This filter blanks that one value in what git stores, so the project file
+# does not show as modified or conflict between people working on different sheets.
+# Enable once per clone with:
+#   git config filter.kicadpro.clean "sh tools/kicad-pro-clean.sh"
+*.kicad_pro filter=kicadpro
+
+# Line endings: always store the KiCad design files the same way, whatever each
+# person's git settings are, so a small edit never shows up as a whole-file change.
+*.kicad_sch text
+*.kicad_pcb text
+*.kicad_sym text
+*.kicad_mod text
+*.kicad_pro text
+*.kicad_dru text
+fp-lib-table text
+sym-lib-table text
+
+# Shell scripts and git hooks must keep Unix line endings on every machine
+*.sh text eol=lf
+images/hooks/* text eol=lf

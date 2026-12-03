@@ -269,3 +269,5 @@ Results are written to the SPICE output log as `.meas` values, including pass/fa
 | `LTspice Simulations/` | Precharge and regen protection simulations |
 
 The images are rebuilt by a pre-commit hook whenever the board or schematic changes. Enable it once per clone with `git config core.hooksPath images/hooks`.
+
+KiCad rewrites one bookkeeping value (`used_designators`) in the project file whenever parts are added or removed, which makes the `.kicad_pro` conflict between people working on different sheets. A git filter blanks that value in what git stores. Enable it once per clone with `git config filter.kicadpro.clean "sh tools/kicad-pro-clean.sh"`.
