@@ -510,12 +510,6 @@
 		(uuid "01b97471-2097-4fad-8333-437d7a059646")
 	)
 	(junction
-		(at 78.74 195.58)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2ba8f855-43e6-48eb-b205-412f67e0cda6")
-	)
-	(junction
 		(at 241.3 124.46)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -813,16 +807,6 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 218.44) (xy 96.52 218.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b71cc12e-b6e2-417b-a8e8-f00bf98d7e6a")
-	)
-	(wire
-		(pts
 			(xy 86.36 243.84) (xy 91.44 243.84)
 		)
 		(stroke
@@ -850,16 +834,6 @@
 			(type default)
 		)
 		(uuid "d0e3e0b6-bfcd-45d4-8ca8-a7cc834d8688")
-	)
-	(wire
-		(pts
-			(xy 78.74 195.58) (xy 78.74 218.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "de04bbb3-093c-4cc1-acfa-95affccaf015")
 	)
 	(wire
 		(pts
@@ -2294,88 +2268,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:NetTie_2")
-		(at 137.16 35.56 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "6bb3fcb0-79d3-43e1-ba42-af1070f4252b")
-		(property "Reference" "NT107"
-			(at 138.43 34.2899 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "NetTie_2"
-			(at 138.43 36.8299 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Footprints:NetTie_AGND_PGND_VIA"
-			(at 137.16 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 137.16 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "AGND to PGND single-point tie"
-			(at 137.16 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "f1315482-3f5e-40a6-86d8-9e609c1b7eb2")
-		)
-		(pin "1"
-			(uuid "bad9e830-c3a8-4197-98b9-430cfa2494a6")
-		)
-		(instances
-			(project "PDB_Rev2"
-				(path "/a4640194-97ce-4304-9566-7b37885dd972"
-					(reference "NT107")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Connector:TestPoint")
 		(at 58.42 243.84 0)
 		(unit 1)
@@ -2537,84 +2429,6 @@
 			(project "PDB_Rev2"
 				(path "/a4640194-97ce-4304-9566-7b37885dd972"
 					(reference "#PWR106")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 137.16 33.02 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "7e4ce647-1944-4ca3-89cc-691fd1d33e19")
-		(property "Reference" "#PWR117"
-			(at 137.16 26.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PGND"
-			(at 137.16 27.94 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 137.16 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 137.16 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 137.16 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4441c228-3165-479a-9914-9001020698c9")
-		)
-		(instances
-			(project "PDB_Rev2"
-				(path "/a4640194-97ce-4304-9566-7b37885dd972"
-					(reference "#PWR117")
 					(unit 1)
 				)
 			)
@@ -2927,84 +2741,6 @@
 			(project "PDB_Rev2"
 				(path "/a4640194-97ce-4304-9566-7b37885dd972"
 					(reference "NT106")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 137.16 38.1 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "a2fa7d60-802a-491a-9d46-ac4a51d06d74")
-		(property "Reference" "#PWR118"
-			(at 137.16 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "AGND11"
-			(at 137.16 43.18 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 137.16 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 137.16 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 137.16 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "61274130-6f61-4702-b579-13757aa76856")
-		)
-		(instances
-			(project "PDB_Rev2"
-				(path "/a4640194-97ce-4304-9566-7b37885dd972"
-					(reference "#PWR118")
 					(unit 1)
 				)
 			)
@@ -3752,62 +3488,6 @@
 			(project "PDB_Rev2"
 				(path "/a4640194-97ce-4304-9566-7b37885dd972"
 					(page "7")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 96.52 210.82)
-		(size 40.64 15.24)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "5adb9171-ee14-4fa0-a623-9194293c2221")
-		(property "Sheetname" "18V_Buck"
-			(at 96.52 210.1084 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "18V_Buck.kicad_sch"
-			(at 96.52 226.6554 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "48V_FUSE" input
-			(at 96.52 218.44 180)
-			(uuid "8c639a29-df0b-42f2-83a9-4d777b60f944")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(instances
-			(project "PDB_Rev2"
-				(path "/a4640194-97ce-4304-9566-7b37885dd972"
-					(page "10")
 				)
 			)
 		)

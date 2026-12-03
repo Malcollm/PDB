@@ -2858,6 +2858,17 @@
 		)
 		(uuid "0b4d3da6-a392-48ce-ac45-faa677af3ed4")
 	)
+	(text "ARCHIVED 2026-12-02: 18 V rail removed from Rev 2. This sheet is NOT part of the board. See README.md in this folder."
+		(exclude_from_sim no)
+		(at 14.732 25.4 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "cd19d454-94a6-4f86-bbd1-843d44629f7f")
+	)
 	(text "SF 461.25 kHz"
 		(exclude_from_sim no)
 		(at 91.44 124.46 0)

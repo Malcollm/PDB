@@ -2916,6 +2916,12 @@
 		(uuid "13e05cb6-5c3f-4096-850b-e094b25ae3b1")
 	)
 	(junction
+		(at 118.11 139.7)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "290ea7c5-1fa4-468b-a109-432e31985a6d")
+	)
+	(junction
 		(at 53.34 111.76)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3107,7 +3113,7 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 139.7) (xy 115.57 139.7)
+			(xy 118.11 139.7) (xy 113.03 139.7)
 		)
 		(stroke
 			(width 0)
@@ -3367,6 +3373,16 @@
 	)
 	(wire
 		(pts
+			(xy 118.11 143.51) (xy 118.11 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8843e255-c811-4de9-9d9f-12ea95132364")
+	)
+	(wire
+		(pts
 			(xy 39.37 104.14) (xy 121.92 104.14)
 		)
 		(stroke
@@ -3487,7 +3503,7 @@
 	)
 	(wire
 		(pts
-			(xy 102.87 139.7) (xy 107.95 139.7)
+			(xy 97.79 139.7) (xy 105.41 139.7)
 		)
 		(stroke
 			(width 0)
@@ -3694,16 +3710,6 @@
 			(justify left bottom)
 		)
 		(uuid "6cfa0541-1677-4b81-b7a3-84daa891f9ca")
-	)
-	(label "VDDA"
-		(at 102.87 139.7 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "9af6a190-dfe0-4af6-8f49-f17d2b23647f")
 	)
 	(label "COMP"
 		(at 172.72 191.77 180)
@@ -4361,6 +4367,98 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 118.11 147.32 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1af98e91-bd8d-4eb1-a71f-045e52a040b7")
+		(property "Reference" "R706"
+			(at 115.57 148.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "10k"
+			(at 115.57 151.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 116.332 147.32 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/46d7760c582640714d605308a25a220a.pdf?productCode=C95204"
+			(at 118.11 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "5 V feedback divider, bottom, 0.1%, 100 mW"
+			(at 118.11 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C95204"
+			(at 118.11 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "48b63e0c-43a5-4978-8bf7-5f59ab8bb29c")
+		)
+		(pin "2"
+			(uuid "d132c7ce-a8fe-4a35-af39-bdf0f8841604")
+		)
+		(instances
+			(project "PDB_Rev2"
+				(path "/a4640194-97ce-4304-9566-7b37885dd972/240824ea-87ce-401d-bf22-a0a484f60c33"
+					(reference "R706")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 167.64 149.86 90)
 		(unit 1)
@@ -4440,6 +4538,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 118.11 151.13 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1ea0e8f8-2821-4aee-86fd-a24fba68bf57")
+		(property "Reference" "#PWR0715"
+			(at 118.11 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "AGND3"
+			(at 118.11 156.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 118.11 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 118.11 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 118.11 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "157c1b42-816c-48e9-b1d7-b7c63cfe2246")
+		)
+		(instances
+			(project "PDB_Rev2"
+				(path "/a4640194-97ce-4304-9566-7b37885dd972/240824ea-87ce-401d-bf22-a0a484f60c33"
+					(reference "#PWR0715")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:D_Zener")
 		(at 328.93 130.81 270)
 		(unit 1)
@@ -4460,7 +4635,7 @@
 				)
 			)
 		)
-		(property "Value" "SMCJ5.0A"
+		(property "Value" "SMCJ6.0A"
 			(at 336.55 132.08 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4470,7 +4645,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SMC"
 			(at 328.93 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -4481,7 +4656,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/4ffc39069ef6aef3785dfbfda82b9e7d.pdf?productCode=C428836"
 			(at 328.93 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -4492,7 +4667,7 @@
 				)
 			)
 		)
-		(property "Description" "5 V output TVS, 5.0 V standoff"
+		(property "Description" "5 V output TVS, 6.0 V standoff"
 			(at 328.93 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -4503,7 +4678,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C428836"
 			(at 328.93 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -4706,6 +4881,83 @@
 			(project "PDB_Rev2"
 				(path "/a4640194-97ce-4304-9566-7b37885dd972/240824ea-87ce-401d-bf22-a0a484f60c33"
 					(reference "C708")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 97.79 139.7 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2fa64864-415a-4be2-b6a0-9acc6f4eafcb")
+		(property "Reference" "#PWR0714"
+			(at 97.79 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 97.79 135.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 97.79 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 97.79 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 97.79 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "64e29f95-61a0-4f9b-8d0e-e094c02cce6d")
+		)
+		(instances
+			(project "PDB_Rev2"
+				(path "/a4640194-97ce-4304-9566-7b37885dd972/240824ea-87ce-401d-bf22-a0a484f60c33"
+					(reference "#PWR0714")
 					(unit 1)
 				)
 			)
@@ -5807,7 +6059,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 111.76 139.7 270)
+		(at 109.22 139.7 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5817,7 +6069,7 @@
 		(dnp no)
 		(uuid "a0d6c125-6972-41f1-84b6-3378dbac9fbd")
 		(property "Reference" "R703"
-			(at 111.76 137.414 90)
+			(at 109.22 137.414 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5826,8 +6078,8 @@
 				)
 			)
 		)
-		(property "Value" "24.9k"
-			(at 111.76 142.24 90)
+		(property "Value" "54.9k"
+			(at 109.22 142.24 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5837,7 +6089,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 111.76 137.922 90)
+			(at 109.22 137.922 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5847,8 +6099,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 111.76 139.7 0)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/837b5ba54f8063c3882b949c35751654.pdf?productCode=C855900"
+			(at 109.22 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5858,8 +6110,19 @@
 				)
 			)
 		)
-		(property "Description" "5 V output select, FB to VDDA, 1%, 100 mW"
-			(at 111.76 139.7 0)
+		(property "Description" "5 V feedback divider, top, 0.1%, 100 mW"
+			(at 109.22 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C855900"
+			(at 109.22 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
