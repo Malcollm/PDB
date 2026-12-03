@@ -1048,7 +1048,7 @@
         "uuid": "a4640194-97ce-4304-9566-7b37885dd972"
       }
     ],
-    "used_designators": "",
+    "used_designators": "C925-930,D905,R905,U901,U1001,U1101,U1201,U1301",
     "variants": []
   },
   "sheets": [
@@ -1087,6 +1087,22 @@
     [
       "e3395fdf-042b-4aa7-a65e-4d17ba707fe2",
       "Actuator_Branches"
+    ],
+    [
+      "38e2593a-8523-4cb6-901e-e01233b3e367",
+      "Actuator_Branch1"
+    ],
+    [
+      "90da6f9c-a993-4d04-8678-12259c5708ac",
+      "Actuator_Branch2"
+    ],
+    [
+      "dd1118b2-d86a-4f28-9ba2-78cd77872910",
+      "Actuator_Branch3"
+    ],
+    [
+      "d1f5a28e-11b9-4b53-b7d7-a32a9647495b",
+      "Actuator_Branch4"
     ]
   ],
   "text_variables": {},

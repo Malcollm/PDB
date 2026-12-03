@@ -2946,6 +2946,12 @@
 		(uuid "45bbf026-7750-4569-a82c-783b86f74eda")
 	)
 	(junction
+		(at 229.87 127)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "47e66418-1762-41a2-bd5e-54db4ae10294")
+	)
+	(junction
 		(at 116.84 104.14)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2974,12 +2980,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8b0bef21-6b4d-4bae-992b-a5979b9c978a")
-	)
-	(junction
-		(at 223.52 127)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8d3c3428-e666-45a8-ab86-fd34c460fd28")
 	)
 	(junction
 		(at 165.1 149.86)
@@ -3553,7 +3553,7 @@
 	)
 	(wire
 		(pts
-			(xy 218.44 127) (xy 241.3 127)
+			(xy 218.44 127) (xy 229.87 127)
 		)
 		(stroke
 			(width 0)
@@ -3610,6 +3610,16 @@
 			(type default)
 		)
 		(uuid "e8a17f33-7beb-4745-9a8c-83ba71ac8888")
+	)
+	(wire
+		(pts
+			(xy 229.87 127) (xy 241.3 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5247e70-f515-4e08-ac1f-d7c4fc1177f7")
 	)
 	(wire
 		(pts
@@ -7029,7 +7039,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 223.52 127 0)
+		(at 229.87 127 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7039,7 +7049,7 @@
 		(dnp no)
 		(uuid "daeb4285-da8e-4e6f-a00a-e4a2fee22a67")
 		(property "Reference" "TP702"
-			(at 223.52 120.142 0)
+			(at 229.87 120.142 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7049,7 +7059,7 @@
 			)
 		)
 		(property "Value" "SW probe pad"
-			(at 223.52 121.92 0)
+			(at 229.87 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7060,7 +7070,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 228.6 127 0)
+			(at 234.95 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7071,7 +7081,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 228.6 127 0)
+			(at 234.95 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7082,7 +7092,7 @@
 			)
 		)
 		(property "Description" "6 V switch node probe pad"
-			(at 223.52 127 0)
+			(at 229.87 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
