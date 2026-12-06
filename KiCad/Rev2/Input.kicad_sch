@@ -11,135 +11,6 @@
 		(company "WiscoHumanoids")
 	)
 	(lib_symbols
-		(symbol "Connector_Generic:Conn_01x01"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Conn_01x01"
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "connector"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Connector*:*_1x??_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Conn_01x01_1_1"
-				(rectangle
-					(start -1.27 1.27)
-					(end 1.27 -1.27)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(rectangle
-					(start -1.27 0.127)
-					(end 0 -0.127)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 3.81)
-					(name "Pin_1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Device:C_Polarized"
 			(pin_numbers
 				(hide yes)
@@ -635,6 +506,164 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Symbols:Conn_01x02_PinSwapped"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x02_PinSwapped"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x02, pin 1/2 positions swapped (no mounting pin). Based on, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x02_PinSwapped_1_1"
+				(rectangle
+					(start -1.27 1.27)
+					(end 1.27 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:+48V"
 			(power global)
 			(pin_numbers
@@ -1085,6 +1114,16 @@
 	)
 	(wire
 		(pts
+			(xy 33.02 45.72) (xy 38.1 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1a59542a-3cb3-4ad9-bda2-e0c1859ed78a")
+	)
+	(wire
+		(pts
 			(xy 86.36 76.2) (xy 93.98 76.2)
 		)
 		(stroke
@@ -1135,6 +1174,16 @@
 	)
 	(wire
 		(pts
+			(xy 38.1 45.72) (xy 38.1 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "55ad1ca6-bc3d-472a-9288-64932160efd2")
+	)
+	(wire
+		(pts
 			(xy 63.5 88.9) (xy 67.31 88.9)
 		)
 		(stroke
@@ -1152,6 +1201,16 @@
 			(type default)
 		)
 		(uuid "646ad462-924a-4c91-860c-9f032e5fa279")
+	)
+	(wire
+		(pts
+			(xy 38.1 48.26) (xy 38.1 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "69435584-10e9-45f0-addd-020bf79155ab")
 	)
 	(wire
 		(pts
@@ -1222,6 +1281,16 @@
 			(type default)
 		)
 		(uuid "d28c4e79-9b37-4af7-9066-7f46cd802c54")
+	)
+	(wire
+		(pts
+			(xy 33.02 48.26) (xy 38.1 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d3aaf3a9-fe78-4b44-8ba3-bcf559f0919c")
 	)
 	(wire
 		(pts
@@ -1447,7 +1516,7 @@
 				)
 			)
 		)
-		(property "Value" "70A"
+		(property "Value" "80A"
 			(at 48.26 72.39 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1457,7 +1526,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Footprints:FUSE_BF1_M5"
+		(property "Footprint" "Footprints:Fuse_1245_12.5x4.5mm"
 			(at 48.26 77.978 90)
 			(hide yes)
 			(show_name no)
@@ -1468,7 +1537,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/960e246dc66fe579b39aa415d04fb3fd.pdf?productCode=C3661745"
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2106062008_Reomax-R1245-80_C2762492.pdf"
 			(at 48.26 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -1479,7 +1548,18 @@
 				)
 			)
 		)
-		(property "Description" "Main fuse, BF1 142.5631.5702, 70 A 58 V"
+		(property "Description" "Main fuse, Reomax R1245.80, 80 A 72 VDC, SMD 12.5 x 4.5 mm"
+			(at 48.26 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2762492"
 			(at 48.26 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -1506,8 +1586,9 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x01")
-		(at 34.29 44.45 270)
+		(lib_id "Symbols:Conn_01x02_PinSwapped")
+		(at 27.94 45.72 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1515,32 +1596,29 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "276d1517-6f25-4cfc-9c43-b2ae33ffcfff")
+		(uuid "1e2f5cba-2fca-48f8-9608-939846810ec6")
 		(property "Reference" "J201"
-			(at 36.83 43.1799 90)
+			(at 26.67 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "Conn_Batt_PWR"
-			(at 36.83 45.7199 90)
+		(property "Value" "Battery In"
+			(at 26.67 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "Footprints:MountingHole_5.3mm_M5_Pad_Via_HP"
-			(at 34.29 44.45 0)
+		(property "Footprint" "Footprints:AMASS_XT90PB-M_1x02_P11.00mm_Vertical"
+			(at 27.94 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1550,8 +1628,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 34.29 44.45 0)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2207061800_Changzhou-Amass-Elec-XT90PB-M-G-Y_C3040688.pdf"
+			(at 27.94 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1561,8 +1639,19 @@
 				)
 			)
 		)
-		(property "Description" "Battery positive, M5 bolt"
-			(at 34.29 44.45 0)
+		(property "Description" "Battery input, XT90 (pin 2 = +, pin 1 = PGND)"
+			(at 27.94 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C3040688"
+			(at 27.94 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1573,7 +1662,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "b2b45686-9ba1-4a53-a33d-52cc0c09e74a")
+			(uuid "c29af3e1-2ffc-45f1-b709-4268598a4fea")
+		)
+		(pin "2"
+			(uuid "ed622577-34f8-4aac-8b3d-2a81dec02eb2")
 		)
 		(instances
 			(project "PDB_Rev2"
@@ -1586,7 +1678,7 @@
 	)
 	(symbol
 		(lib_id "power:+48V")
-		(at 34.29 39.37 0)
+		(at 38.1 43.18 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1597,7 +1689,7 @@
 		(fields_autoplaced yes)
 		(uuid "3606ddff-74d1-4642-b4f5-3b13d5bbe0ef")
 		(property "Reference" "#PWR0201"
-			(at 34.29 43.18 0)
+			(at 38.1 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1608,7 +1700,7 @@
 			)
 		)
 		(property "Value" "+48V_BATT"
-			(at 34.29 34.29 0)
+			(at 38.1 38.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1618,7 +1710,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 34.29 39.37 0)
+			(at 38.1 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1629,7 +1721,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 34.29 39.37 0)
+			(at 38.1 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1640,7 +1732,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+48V\""
-			(at 34.29 39.37 0)
+			(at 38.1 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2168,7 +2260,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 57.15 49.53 0)
+		(at 38.1 50.8 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2179,7 +2271,7 @@
 		(fields_autoplaced yes)
 		(uuid "b4f1d825-da57-4a16-bf4b-0415c4bd539a")
 		(property "Reference" "#PWR0203"
-			(at 57.15 55.88 0)
+			(at 38.1 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2190,7 +2282,7 @@
 			)
 		)
 		(property "Value" "PGND"
-			(at 59.69 50.7999 0)
+			(at 40.64 52.0699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2201,7 +2293,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 57.15 49.53 0)
+			(at 38.1 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2212,7 +2304,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 57.15 49.53 0)
+			(at 38.1 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2223,7 +2315,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 57.15 49.53 0)
+			(at 38.1 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2240,85 +2332,6 @@
 			(project "PDB_Rev2"
 				(path "/a4640194-97ce-4304-9566-7b37885dd972/11ec866b-d9fb-46d9-b635-bd9b8a1beb19"
 					(reference "#PWR0203")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x01")
-		(at 57.15 44.45 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b9148920-45bf-45b9-a2b7-a54c47887fa1")
-		(property "Reference" "J202"
-			(at 59.69 43.1799 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "Conn_Batt_GND"
-			(at 59.69 45.7199 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Footprints:MountingHole_5.3mm_M5_Pad_Via_HP"
-			(at 57.15 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 57.15 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Battery negative, M5 bolt"
-			(at 57.15 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "90bf60e6-319c-46f1-968f-14b5e646af3f")
-		)
-		(instances
-			(project "PDB_Rev2"
-				(path "/a4640194-97ce-4304-9566-7b37885dd972/11ec866b-d9fb-46d9-b635-bd9b8a1beb19"
-					(reference "J202")
 					(unit 1)
 				)
 			)
