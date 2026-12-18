@@ -3227,12 +3227,6 @@
 		(uuid "3c6f02c6-a08c-4c3d-8b32-1f01c0858be3")
 	)
 	(junction
-		(at 346.71 127)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "45bbf026-7750-4569-a82c-783b86f74eda")
-	)
-	(junction
 		(at 229.87 127)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3267,6 +3261,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8b0bef21-6b4d-4bae-992b-a5979b9c978a")
+	)
+	(junction
+		(at 342.9 127)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9447b035-f4ae-4d67-8821-567ae092115c")
 	)
 	(junction
 		(at 165.1 149.86)
@@ -3560,6 +3560,16 @@
 	)
 	(wire
 		(pts
+			(xy 342.9 127) (xy 346.71 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "54b373ba-b922-4bf1-96a0-7eb6f1cfd381")
+	)
+	(wire
+		(pts
 			(xy 184.15 88.9) (xy 187.96 88.9)
 		)
 		(stroke
@@ -3600,7 +3610,7 @@
 	)
 	(wire
 		(pts
-			(xy 273.05 127) (xy 346.71 127)
+			(xy 273.05 127) (xy 342.9 127)
 		)
 		(stroke
 			(width 0)
@@ -3687,6 +3697,16 @@
 			(type default)
 		)
 		(uuid "93beefb7-ec08-48e4-b037-e18026cecd16")
+	)
+	(wire
+		(pts
+			(xy 342.9 121.92) (xy 346.71 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "989ab77d-1b01-46f5-bb88-6376846ba244")
 	)
 	(wire
 		(pts
@@ -3787,6 +3807,16 @@
 			(type default)
 		)
 		(uuid "b580e996-3450-49b5-b889-cb98f3f0af0f")
+	)
+	(wire
+		(pts
+			(xy 342.9 121.92) (xy 342.9 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bc3ff67e-12fa-42ea-9144-601418ad7da1")
 	)
 	(wire
 		(pts
@@ -3948,7 +3978,7 @@
 		)
 		(uuid "1a8cbcee-f63b-4a0b-8ff1-e7709e3b6b5f")
 	)
-	(label "5V_VCC"
+	(label "VCC"
 		(at 162.56 104.14 0)
 		(effects
 			(font
@@ -3958,7 +3988,7 @@
 		)
 		(uuid "3c8be296-f4dd-45cc-949d-4023aaa37d7e")
 	)
-	(label "5V_VCC"
+	(label "VCC"
 		(at 170.18 88.9 180)
 		(effects
 			(font
@@ -7105,7 +7135,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 346.71 127 0)
+		(at 346.71 121.92 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7116,7 +7146,7 @@
 		(fields_autoplaced yes)
 		(uuid "c109e0a1-fa61-44ce-b410-4efde00d3054")
 		(property "Reference" "#PWR0713"
-			(at 346.71 130.81 0)
+			(at 346.71 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7127,7 +7157,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 346.71 121.92 0)
+			(at 346.71 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7137,7 +7167,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 346.71 127 0)
+			(at 346.71 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7148,7 +7178,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 346.71 127 0)
+			(at 346.71 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7159,7 +7189,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 346.71 127 0)
+			(at 346.71 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
