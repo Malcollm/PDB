@@ -4718,7 +4718,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SON:VSONP-8-1EP_5x6_P1.27mm"
+		(property "Footprint" "Footprints:VSONP-8-1EP_5x6_P1.27mm"
 			(at 180.34 208.28 0)
 			(hide yes)
 			(show_name no)
@@ -4740,7 +4740,7 @@
 				)
 			)
 		)
-		(property "Description" "Brake chopper dump FET, 100 V 79 A"
+		(property "Description" "Precharge FET, 100 V 79 A"
 			(at 177.8 203.2 0)
 			(hide yes)
 			(show_name no)
