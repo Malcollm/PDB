@@ -1312,6 +1312,16 @@
 		)
 		(uuid "84cff840-3c98-471a-b8b8-18aee089377a")
 	)
+	(wire
+		(pts
+			(xy 213.36 146.05) (xy 219.71 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "110ff20d-2cea-4458-8be6-bfd40f3a241f")
+	)
 	(label "ESTOP_EN1"
 		(at 242.57 57.15 0)
 		(effects
@@ -1344,7 +1354,7 @@
 	)
 	(hierarchical_label "48V_ESTOP"
 		(shape output)
-		(at 231.14 120.65 180)
+		(at 186.69 110.49 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1355,18 +1365,18 @@
 	)
 	(hierarchical_label "48V_MAIN"
 		(shape input)
-		(at 231.14 105.41 180)
+		(at 219.71 146.05 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "ef5efc10-f134-4288-993e-98477840d094")
 	)
 	(symbol
 		(lib_id "Transistor_FET:Q_NMOS_SGD")
-		(at 355.6 114.3 0)
+		(at 250.19 170.18 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1376,7 +1386,7 @@
 		(dnp no)
 		(uuid "0172be20-a82a-4072-bb35-3aa5c3e5053c")
 		(property "Reference" "Q404"
-			(at 361.95 113.0299 0)
+			(at 256.54 168.9099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1387,7 +1397,7 @@
 			)
 		)
 		(property "Value" "ISC022N10NM6ATMA1"
-			(at 361.95 115.5699 0)
+			(at 256.54 171.4499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1398,7 +1408,7 @@
 			)
 		)
 		(property "Footprint" "Package_SON:VSONP-8-1EP_5x6_P1.27mm"
-			(at 360.68 111.76 0)
+			(at 255.27 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1409,7 +1419,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.infineon.com/part/ISC022N10NM6"
-			(at 355.6 127 0)
+			(at 250.19 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1420,7 +1430,7 @@
 			)
 		)
 		(property "Description" "E-stop switch FET, 100 V 2.24 mOhm, 5x6"
-			(at 355.6 114.3 0)
+			(at 250.19 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1431,7 +1441,7 @@
 			)
 		)
 		(property "Sim.Device" "NMOS"
-			(at 355.6 131.445 0)
+			(at 250.19 187.325 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1442,7 +1452,7 @@
 			)
 		)
 		(property "Sim.Type" "VDMOS"
-			(at 355.6 133.35 0)
+			(at 250.19 189.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1453,7 +1463,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=S 2=G 3=D"
-			(at 355.6 129.54 0)
+			(at 250.19 185.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1464,7 +1474,7 @@
 			)
 		)
 		(property "LCSC" "C6061656"
-			(at 355.6 114.3 0)
+			(at 250.19 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1572,7 +1582,7 @@
 	)
 	(symbol
 		(lib_id "Transistor_FET:Q_NMOS_SGD")
-		(at 355.6 88.9 0)
+		(at 250.19 144.78 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1582,7 +1592,7 @@
 		(dnp no)
 		(uuid "675037f3-a336-4fc1-873c-f8fa1fd6f599")
 		(property "Reference" "Q403"
-			(at 361.95 87.6299 0)
+			(at 256.54 143.5099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1593,7 +1603,7 @@
 			)
 		)
 		(property "Value" "ISC022N10NM6ATMA1"
-			(at 361.95 90.1699 0)
+			(at 256.54 146.0499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1604,7 +1614,7 @@
 			)
 		)
 		(property "Footprint" "Package_SON:VSONP-8-1EP_5x6_P1.27mm"
-			(at 360.68 86.36 0)
+			(at 255.27 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1615,7 +1625,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.infineon.com/part/ISC022N10NM6"
-			(at 355.6 101.6 0)
+			(at 250.19 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1626,7 +1636,7 @@
 			)
 		)
 		(property "Description" "E-stop switch FET, 100 V 2.24 mOhm, 5x6"
-			(at 355.6 88.9 0)
+			(at 250.19 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1637,7 +1647,7 @@
 			)
 		)
 		(property "Sim.Device" "NMOS"
-			(at 355.6 106.045 0)
+			(at 250.19 161.925 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1648,7 +1658,7 @@
 			)
 		)
 		(property "Sim.Type" "VDMOS"
-			(at 355.6 107.95 0)
+			(at 250.19 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1659,7 +1669,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=S 2=G 3=D"
-			(at 355.6 104.14 0)
+			(at 250.19 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1670,7 +1680,7 @@
 			)
 		)
 		(property "LCSC" "C6061656"
-			(at 355.6 88.9 0)
+			(at 250.19 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1792,7 +1802,7 @@
 	)
 	(symbol
 		(lib_id "Transistor_FET:Q_NMOS_SGD")
-		(at 355.6 139.7 0)
+		(at 250.19 195.58 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1802,7 +1812,7 @@
 		(dnp no)
 		(uuid "c74210cd-7bc6-4f44-bba4-bed6424a3d48")
 		(property "Reference" "Q405"
-			(at 361.95 138.4299 0)
+			(at 256.54 194.3099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1813,7 +1823,7 @@
 			)
 		)
 		(property "Value" "ISC022N10NM6ATMA1"
-			(at 361.95 140.9699 0)
+			(at 256.54 196.8499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1824,7 +1834,7 @@
 			)
 		)
 		(property "Footprint" "Package_SON:VSONP-8-1EP_5x6_P1.27mm"
-			(at 360.68 137.16 0)
+			(at 255.27 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1835,7 +1845,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.infineon.com/part/ISC022N10NM6"
-			(at 355.6 152.4 0)
+			(at 250.19 208.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1846,7 +1856,7 @@
 			)
 		)
 		(property "Description" "E-stop switch FET, 100 V 2.24 mOhm, 5x6"
-			(at 355.6 139.7 0)
+			(at 250.19 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1857,7 +1867,7 @@
 			)
 		)
 		(property "Sim.Device" "NMOS"
-			(at 355.6 156.845 0)
+			(at 250.19 212.725 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1868,7 +1878,7 @@
 			)
 		)
 		(property "Sim.Type" "VDMOS"
-			(at 355.6 158.75 0)
+			(at 250.19 214.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1879,7 +1889,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=S 2=G 3=D"
-			(at 355.6 154.94 0)
+			(at 250.19 210.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1890,7 +1900,7 @@
 			)
 		)
 		(property "LCSC" "C6061656"
-			(at 355.6 139.7 0)
+			(at 250.19 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2017,7 +2027,7 @@
 	)
 	(symbol
 		(lib_id "PDB_ICs:TPS48111LQDGXRQ1")
-		(at 304.8 101.6 0)
+		(at 199.39 157.48 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2027,7 +2037,7 @@
 		(dnp no)
 		(uuid "f4301d2a-e834-4959-9fc7-5e11ee9e5c6c")
 		(property "Reference" "U403"
-			(at 304.8 85.09 0)
+			(at 199.39 140.97 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2037,7 +2047,7 @@
 			)
 		)
 		(property "Value" "TPS48111LQDGXRQ1"
-			(at 304.8 118.11 0)
+			(at 199.39 173.99 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2047,7 +2057,7 @@
 			)
 		)
 		(property "Footprint" "Footprints:VSSOP-20_19P-L5.0-W3.0-P0.50-LS5.0-BL_PE16"
-			(at 304.8 120.65 0)
+			(at 199.39 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2058,7 +2068,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps4811-q1.pdf"
-			(at 304.8 123.19 0)
+			(at 199.39 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2069,7 +2079,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 304.8 101.6 0)
+			(at 199.39 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2080,7 +2090,7 @@
 			)
 		)
 		(property "LCSC" "C17558994"
-			(at 304.8 130.81 0)
+			(at 199.39 186.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
