@@ -1477,19 +1477,13 @@
 		(uuid "84cff840-3c98-471a-b8b8-18aee089377a")
 	)
 	(junction
-		(at 227.33 191.77)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "07964ea9-896f-4510-b031-a66434ac99c5")
-	)
-	(junction
 		(at 180.34 176.53)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0d831b1a-bb26-4c9b-b1fa-07a8b0c10939")
 	)
 	(junction
-		(at 254 187.96)
+		(at 273.05 154.94)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "11e92e09-1cb6-442f-a557-433e70ddf5de")
@@ -1501,7 +1495,7 @@
 		(uuid "19e9d18e-b9d5-43aa-a3d3-c53ca23461fc")
 	)
 	(junction
-		(at 254 207.01)
+		(at 273.05 173.99)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5e6e69a3-5243-43fb-b6cb-520b9b68db48")
@@ -1519,7 +1513,7 @@
 		(uuid "8bfa8317-f8ed-4ce5-8647-cd188a2ca2ff")
 	)
 	(junction
-		(at 246.38 191.77)
+		(at 265.43 158.75)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "94db6361-9146-4e52-8bce-e8f76079005f")
@@ -1543,6 +1537,10 @@
 	(no_connect
 		(at 185.42 166.37)
 		(uuid "406a2fd2-ea6c-4be6-af04-34a4573533c1")
+	)
+	(no_connect
+		(at 213.36 191.77)
+		(uuid "dabe0033-d3c3-4dcc-a072-7ee8fbc49a63")
 	)
 	(wire
 		(pts
@@ -1586,7 +1584,7 @@
 	)
 	(wire
 		(pts
-			(xy 254 207.01) (xy 254 203.2)
+			(xy 273.05 173.99) (xy 273.05 170.18)
 		)
 		(stroke
 			(width 0)
@@ -1616,7 +1614,7 @@
 	)
 	(wire
 		(pts
-			(xy 265.43 191.77) (xy 265.43 198.12)
+			(xy 284.48 158.75) (xy 284.48 165.1)
 		)
 		(stroke
 			(width 0)
@@ -1636,7 +1634,7 @@
 	)
 	(wire
 		(pts
-			(xy 234.95 207.01) (xy 254 207.01)
+			(xy 254 173.99) (xy 273.05 173.99)
 		)
 		(stroke
 			(width 0)
@@ -1646,7 +1644,7 @@
 	)
 	(wire
 		(pts
-			(xy 273.05 207.01) (xy 273.05 203.2)
+			(xy 292.1 173.99) (xy 292.1 170.18)
 		)
 		(stroke
 			(width 0)
@@ -1666,17 +1664,7 @@
 	)
 	(wire
 		(pts
-			(xy 254 212.09) (xy 256.54 212.09)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "47997a5b-38ed-4b2c-bf26-5acb0af30932")
-	)
-	(wire
-		(pts
-			(xy 254 187.96) (xy 254 193.04)
+			(xy 273.05 154.94) (xy 273.05 160.02)
 		)
 		(stroke
 			(width 0)
@@ -1696,7 +1684,7 @@
 	)
 	(wire
 		(pts
-			(xy 254 207.01) (xy 273.05 207.01)
+			(xy 273.05 173.99) (xy 292.1 173.99)
 		)
 		(stroke
 			(width 0)
@@ -1726,6 +1714,16 @@
 	)
 	(wire
 		(pts
+			(xy 273.05 179.07) (xy 276.86 179.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6185b8de-6036-4c26-9ebb-549db55d6f40")
+	)
+	(wire
+		(pts
 			(xy 180.34 181.61) (xy 185.42 181.61)
 		)
 		(stroke
@@ -1746,7 +1744,7 @@
 	)
 	(wire
 		(pts
-			(xy 234.95 203.2) (xy 234.95 207.01)
+			(xy 254 170.18) (xy 254 173.99)
 		)
 		(stroke
 			(width 0)
@@ -1756,7 +1754,7 @@
 	)
 	(wire
 		(pts
-			(xy 227.33 191.77) (xy 227.33 198.12)
+			(xy 246.38 158.75) (xy 246.38 165.1)
 		)
 		(stroke
 			(width 0)
@@ -1766,7 +1764,7 @@
 	)
 	(wire
 		(pts
-			(xy 254 187.96) (xy 254 182.88)
+			(xy 273.05 154.94) (xy 273.05 149.86)
 		)
 		(stroke
 			(width 0)
@@ -1793,26 +1791,6 @@
 			(type default)
 		)
 		(uuid "8002e51c-0ecc-47c4-a1ec-1d355a399512")
-	)
-	(wire
-		(pts
-			(xy 217.17 151.13) (xy 217.17 161.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "84df5be7-c5e8-45cc-9d71-055991384439")
-	)
-	(wire
-		(pts
-			(xy 213.36 151.13) (xy 217.17 151.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "85bf5be6-2669-4047-938e-dcb1b73afaf7")
 	)
 	(wire
 		(pts
@@ -1846,7 +1824,7 @@
 	)
 	(wire
 		(pts
-			(xy 246.38 191.77) (xy 246.38 198.12)
+			(xy 265.43 158.75) (xy 265.43 165.1)
 		)
 		(stroke
 			(width 0)
@@ -1856,13 +1834,13 @@
 	)
 	(wire
 		(pts
-			(xy 213.36 191.77) (xy 227.33 191.77)
+			(xy 273.05 149.86) (xy 275.59 149.86)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "9d05c5ca-6f34-4508-9c43-f3b4626b3d45")
+		(uuid "99f53b81-b3f6-4c64-bd67-8341b8f8a549")
 	)
 	(wire
 		(pts
@@ -1876,17 +1854,7 @@
 	)
 	(wire
 		(pts
-			(xy 254 182.88) (xy 257.81 182.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bd4db5b6-57d5-4080-83ee-2ce470277d2b")
-	)
-	(wire
-		(pts
-			(xy 254 187.96) (xy 273.05 187.96)
+			(xy 273.05 154.94) (xy 292.1 154.94)
 		)
 		(stroke
 			(width 0)
@@ -1906,7 +1874,7 @@
 	)
 	(wire
 		(pts
-			(xy 246.38 191.77) (xy 265.43 191.77)
+			(xy 265.43 158.75) (xy 284.48 158.75)
 		)
 		(stroke
 			(width 0)
@@ -1916,7 +1884,7 @@
 	)
 	(wire
 		(pts
-			(xy 273.05 187.96) (xy 273.05 193.04)
+			(xy 292.1 154.94) (xy 292.1 160.02)
 		)
 		(stroke
 			(width 0)
@@ -1926,7 +1894,7 @@
 	)
 	(wire
 		(pts
-			(xy 234.95 193.04) (xy 234.95 187.96)
+			(xy 254 160.02) (xy 254 154.94)
 		)
 		(stroke
 			(width 0)
@@ -1936,7 +1904,7 @@
 	)
 	(wire
 		(pts
-			(xy 227.33 191.77) (xy 246.38 191.77)
+			(xy 246.38 158.75) (xy 265.43 158.75)
 		)
 		(stroke
 			(width 0)
@@ -1946,17 +1914,7 @@
 	)
 	(wire
 		(pts
-			(xy 217.17 161.29) (xy 213.36 161.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dd45e182-dbd9-46d2-ae8c-bf528c243c1b")
-	)
-	(wire
-		(pts
-			(xy 254 207.01) (xy 254 212.09)
+			(xy 273.05 173.99) (xy 273.05 179.07)
 		)
 		(stroke
 			(width 0)
@@ -1966,7 +1924,7 @@
 	)
 	(wire
 		(pts
-			(xy 234.95 187.96) (xy 254 187.96)
+			(xy 254 154.94) (xy 273.05 154.94)
 		)
 		(stroke
 			(width 0)
@@ -2036,7 +1994,7 @@
 	)
 	(hierarchical_label "48V_ESTOP"
 		(shape output)
-		(at 257.81 182.88 0)
+		(at 276.86 179.07 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2047,7 +2005,7 @@
 	)
 	(hierarchical_label "48V_MAIN"
 		(shape input)
-		(at 256.54 212.09 0)
+		(at 275.59 149.86 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2069,7 +2027,7 @@
 	)
 	(symbol
 		(lib_id "Transistor_FET:Q_NMOS_SGD")
-		(at 251.46 198.12 0)
+		(at 270.51 165.1 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2079,7 +2037,7 @@
 		(dnp no)
 		(uuid "0172be20-a82a-4072-bb35-3aa5c3e5053c")
 		(property "Reference" "Q404"
-			(at 257.81 196.8499 0)
+			(at 276.86 163.8299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2090,7 +2048,7 @@
 			)
 		)
 		(property "Value" "ISC022N10NM6ATMA1"
-			(at 257.81 199.3899 0)
+			(at 276.86 166.3699 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2102,7 +2060,7 @@
 			)
 		)
 		(property "Footprint" "Package_SON:VSONP-8-1EP_5x6_P1.27mm"
-			(at 256.54 195.58 0)
+			(at 275.59 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2113,7 +2071,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.infineon.com/part/ISC022N10NM6"
-			(at 251.46 210.82 0)
+			(at 270.51 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2124,7 +2082,7 @@
 			)
 		)
 		(property "Description" "E-stop switch FET, 100 V 2.24 mOhm, 5x6"
-			(at 251.46 198.12 0)
+			(at 270.51 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2135,7 +2093,7 @@
 			)
 		)
 		(property "Sim.Device" "NMOS"
-			(at 251.46 215.265 0)
+			(at 270.51 182.245 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2146,7 +2104,7 @@
 			)
 		)
 		(property "Sim.Type" "VDMOS"
-			(at 251.46 217.17 0)
+			(at 270.51 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2157,7 +2115,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=S 2=G 3=D"
-			(at 251.46 213.36 0)
+			(at 270.51 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2168,7 +2126,7 @@
 			)
 		)
 		(property "LCSC" "C6061656"
-			(at 251.46 198.12 0)
+			(at 270.51 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2436,7 +2394,7 @@
 	)
 	(symbol
 		(lib_id "Transistor_FET:Q_NMOS_SGD")
-		(at 232.41 198.12 0)
+		(at 251.46 165.1 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2446,7 +2404,7 @@
 		(dnp no)
 		(uuid "675037f3-a336-4fc1-873c-f8fa1fd6f599")
 		(property "Reference" "Q403"
-			(at 238.76 196.8499 0)
+			(at 257.81 163.8299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2457,7 +2415,7 @@
 			)
 		)
 		(property "Value" "ISC022N10NM6ATMA1"
-			(at 243.84 204.978 0)
+			(at 262.89 171.958 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2468,7 +2426,7 @@
 			)
 		)
 		(property "Footprint" "Package_SON:VSONP-8-1EP_5x6_P1.27mm"
-			(at 237.49 195.58 0)
+			(at 256.54 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2479,7 +2437,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.infineon.com/part/ISC022N10NM6"
-			(at 232.41 210.82 0)
+			(at 251.46 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2490,7 +2448,7 @@
 			)
 		)
 		(property "Description" "E-stop switch FET, 100 V 2.24 mOhm, 5x6"
-			(at 232.41 198.12 0)
+			(at 251.46 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2501,7 +2459,7 @@
 			)
 		)
 		(property "Sim.Device" "NMOS"
-			(at 232.41 215.265 0)
+			(at 251.46 182.245 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2512,7 +2470,7 @@
 			)
 		)
 		(property "Sim.Type" "VDMOS"
-			(at 232.41 217.17 0)
+			(at 251.46 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2523,7 +2481,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=S 2=G 3=D"
-			(at 232.41 213.36 0)
+			(at 251.46 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2534,7 +2492,7 @@
 			)
 		)
 		(property "LCSC" "C6061656"
-			(at 232.41 198.12 0)
+			(at 251.46 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2812,7 +2770,7 @@
 	)
 	(symbol
 		(lib_id "Transistor_FET:Q_NMOS_SGD")
-		(at 270.51 198.12 0)
+		(at 289.56 165.1 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2822,7 +2780,7 @@
 		(dnp no)
 		(uuid "c74210cd-7bc6-4f44-bba4-bed6424a3d48")
 		(property "Reference" "Q405"
-			(at 276.86 196.8499 0)
+			(at 295.91 163.8299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2833,7 +2791,7 @@
 			)
 		)
 		(property "Value" "ISC022N10NM6ATMA1"
-			(at 276.86 199.3899 0)
+			(at 295.91 166.3699 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2845,7 +2803,7 @@
 			)
 		)
 		(property "Footprint" "Package_SON:VSONP-8-1EP_5x6_P1.27mm"
-			(at 275.59 195.58 0)
+			(at 294.64 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2856,7 +2814,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.infineon.com/part/ISC022N10NM6"
-			(at 270.51 210.82 0)
+			(at 289.56 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2867,7 +2825,7 @@
 			)
 		)
 		(property "Description" "E-stop switch FET, 100 V 2.24 mOhm, 5x6"
-			(at 270.51 198.12 0)
+			(at 289.56 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2878,7 +2836,7 @@
 			)
 		)
 		(property "Sim.Device" "NMOS"
-			(at 270.51 215.265 0)
+			(at 289.56 182.245 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2889,7 +2847,7 @@
 			)
 		)
 		(property "Sim.Type" "VDMOS"
-			(at 270.51 217.17 0)
+			(at 289.56 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2900,7 +2858,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=S 2=G 3=D"
-			(at 270.51 213.36 0)
+			(at 289.56 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2911,7 +2869,7 @@
 			)
 		)
 		(property "LCSC" "C6061656"
-			(at 270.51 198.12 0)
+			(at 289.56 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
