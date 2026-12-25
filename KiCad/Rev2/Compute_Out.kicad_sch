@@ -1084,7 +1084,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Footprints:AMASS_XT30UPB-F_1x02_P5.0mm_Vertical"
+		(property "Footprint" "Connector_AMASS:AMASS_XT30PW-F_1x02_P2.50mm_Horizontal"
 			(at 190.5 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -1095,7 +1095,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/1062cb8d320432b7b9c1544228df14c9.pdf?productCode=C108769"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2312181139_Changzhou-Amass-Elec-XT30PW-F20-G-Y_C2913282.pdf"
 			(at 190.5 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -1117,7 +1117,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C108769"
+		(property "LCSC" "C30170176"
 			(at 190.5 76.2 0)
 			(hide yes)
 			(show_name no)

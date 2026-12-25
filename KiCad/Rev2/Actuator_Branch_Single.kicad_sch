@@ -594,7 +594,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Footprints:AMASS_XT60PB-F_1x02_P7.20mm_Vertical"
+		(property "Footprint" "Connector_AMASS:AMASS_XT30PW-F_1x02_P2.50mm_Horizontal"
 			(at 228.6 127 0)
 			(hide yes)
 			(show_name no)
@@ -605,7 +605,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2312211037_Changzhou-Amass-Elec-XT60PB-F-G-Y_C19268038.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2312181139_Changzhou-Amass-Elec-XT30PW-F20-G-Y_C2913282.pdf"
 			(at 228.6 127 0)
 			(hide yes)
 			(show_name no)
@@ -616,7 +616,7 @@
 				)
 			)
 		)
-		(property "Description" "Actuator branch output, XT60 (pin 2 = +, pin 1 = PGND)"
+		(property "Description" "Actuator branch output, XT30 (pin 2 = +, pin 1 = PGND)"
 			(at 228.6 127 0)
 			(hide yes)
 			(show_name no)
@@ -627,7 +627,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C19268038"
+		(property "LCSC" "C30170176"
 			(at 228.6 127 0)
 			(hide yes)
 			(show_name no)

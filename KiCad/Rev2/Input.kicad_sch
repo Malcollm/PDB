@@ -1617,7 +1617,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Footprints:AMASS_XT90PB-M_1x02_P11.00mm_Vertical"
+		(property "Footprint" "Connector_AMASS:AMASS_XT90PW-M_1x02_P10.90mm_Horizontal"
 			(at 27.94 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -1628,7 +1628,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2207061800_Changzhou-Amass-Elec-XT90PB-M-G-Y_C3040688.pdf"
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2207061800_Changzhou-Amass-Elec-XT90PW-M-G-Y_C3040689.pdf"
 			(at 27.94 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -1650,7 +1650,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C3040688"
+		(property "LCSC" "C3040689"
 			(at 27.94 45.72 0)
 			(hide yes)
 			(show_name no)
