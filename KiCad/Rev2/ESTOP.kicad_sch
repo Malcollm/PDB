@@ -1851,12 +1851,6 @@
 		(uuid "28059ae5-b45d-444a-8a0f-964da455c80d")
 	)
 	(junction
-		(at 224.79 171.45)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "42bfb67e-7951-4d2a-adde-9840a0328e3a")
-	)
-	(junction
 		(at 175.26 137.16)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1897,6 +1891,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "edb64dc5-452f-4ca8-aa26-06da5eb360a2")
+	)
+	(junction
+		(at 224.79 171.45)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f5e54063-ab9a-40ab-94a9-c63d15991efd")
 	)
 	(junction
 		(at 215.9 171.45)
@@ -2364,7 +2364,7 @@
 	)
 	(wire
 		(pts
-			(xy 224.79 171.45) (xy 232.41 171.45)
+			(xy 224.79 171.45) (xy 236.22 171.45)
 		)
 		(stroke
 			(width 0)
@@ -2623,7 +2623,7 @@
 		(uuid "78191932-b245-4bb7-b6a6-038b94eb3ea6")
 	)
 	(label "GATE_DRIVE"
-		(at 232.41 171.45 0)
+		(at 236.22 171.45 0)
 		(effects
 			(font
 				(size 1.27 1.27)
