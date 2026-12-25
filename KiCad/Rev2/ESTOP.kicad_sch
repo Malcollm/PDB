@@ -1800,7 +1800,7 @@
 	)
 	(text "Steps down to ~3.3V"
 		(exclude_from_sim no)
-		(at 315.214 190.5 0)
+		(at 350.774 184.15 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1815,7 +1815,7 @@
 		(uuid "0d831b1a-bb26-4c9b-b1fa-07a8b0c10939")
 	)
 	(junction
-		(at 295.91 170.18)
+		(at 331.47 163.83)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "15ee3f3a-91ca-4167-b8f8-5f1aa40ef5f7")
@@ -1839,13 +1839,13 @@
 		(uuid "22ab43e6-6221-410c-b087-ec12678a41d0")
 	)
 	(junction
-		(at 295.91 151.13)
+		(at 331.47 144.78)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2539a7c1-4103-4b35-b448-64d1fdf050b8")
 	)
 	(junction
-		(at 295.91 175.26)
+		(at 331.47 168.91)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "28059ae5-b45d-444a-8a0f-964da455c80d")
@@ -1887,7 +1887,7 @@
 		(uuid "e6936712-5db5-401c-b477-83a220bb7b1b")
 	)
 	(junction
-		(at 295.91 186.69)
+		(at 331.47 180.34)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "edb64dc5-452f-4ca8-aa26-06da5eb360a2")
@@ -1984,7 +1984,7 @@
 	)
 	(wire
 		(pts
-			(xy 295.91 170.18) (xy 295.91 166.37)
+			(xy 331.47 163.83) (xy 331.47 160.02)
 		)
 		(stroke
 			(width 0)
@@ -2044,7 +2044,7 @@
 	)
 	(wire
 		(pts
-			(xy 265.43 170.18) (xy 295.91 170.18)
+			(xy 300.99 163.83) (xy 331.47 163.83)
 		)
 		(stroke
 			(width 0)
@@ -2084,7 +2084,7 @@
 	)
 	(wire
 		(pts
-			(xy 323.85 170.18) (xy 323.85 166.37)
+			(xy 359.41 163.83) (xy 359.41 160.02)
 		)
 		(stroke
 			(width 0)
@@ -2104,7 +2104,7 @@
 	)
 	(wire
 		(pts
-			(xy 295.91 151.13) (xy 295.91 156.21)
+			(xy 331.47 144.78) (xy 331.47 149.86)
 		)
 		(stroke
 			(width 0)
@@ -2124,7 +2124,7 @@
 	)
 	(wire
 		(pts
-			(xy 295.91 175.26) (xy 295.91 179.07)
+			(xy 331.47 168.91) (xy 331.47 172.72)
 		)
 		(stroke
 			(width 0)
@@ -2144,7 +2144,7 @@
 	)
 	(wire
 		(pts
-			(xy 293.37 186.69) (xy 295.91 186.69)
+			(xy 328.93 180.34) (xy 331.47 180.34)
 		)
 		(stroke
 			(width 0)
@@ -2154,7 +2154,7 @@
 	)
 	(wire
 		(pts
-			(xy 285.75 186.69) (xy 283.21 186.69)
+			(xy 321.31 180.34) (xy 318.77 180.34)
 		)
 		(stroke
 			(width 0)
@@ -2164,7 +2164,7 @@
 	)
 	(wire
 		(pts
-			(xy 295.91 175.26) (xy 307.34 175.26)
+			(xy 331.47 168.91) (xy 342.9 168.91)
 		)
 		(stroke
 			(width 0)
@@ -2214,7 +2214,7 @@
 	)
 	(wire
 		(pts
-			(xy 295.91 170.18) (xy 323.85 170.18)
+			(xy 331.47 163.83) (xy 359.41 163.83)
 		)
 		(stroke
 			(width 0)
@@ -2224,7 +2224,7 @@
 	)
 	(wire
 		(pts
-			(xy 265.43 166.37) (xy 265.43 170.18)
+			(xy 300.99 160.02) (xy 300.99 163.83)
 		)
 		(stroke
 			(width 0)
@@ -2234,7 +2234,7 @@
 	)
 	(wire
 		(pts
-			(xy 295.91 151.13) (xy 295.91 146.05)
+			(xy 331.47 144.78) (xy 331.47 139.7)
 		)
 		(stroke
 			(width 0)
@@ -2264,7 +2264,7 @@
 	)
 	(wire
 		(pts
-			(xy 283.21 186.69) (xy 283.21 190.5)
+			(xy 318.77 180.34) (xy 318.77 184.15)
 		)
 		(stroke
 			(width 0)
@@ -2334,7 +2334,7 @@
 	)
 	(wire
 		(pts
-			(xy 295.91 184.15) (xy 295.91 186.69)
+			(xy 331.47 177.8) (xy 331.47 180.34)
 		)
 		(stroke
 			(width 0)
@@ -2344,7 +2344,7 @@
 	)
 	(wire
 		(pts
-			(xy 295.91 146.05) (xy 298.45 146.05)
+			(xy 331.47 139.7) (xy 334.01 139.7)
 		)
 		(stroke
 			(width 0)
@@ -2404,7 +2404,7 @@
 	)
 	(wire
 		(pts
-			(xy 323.85 151.13) (xy 323.85 156.21)
+			(xy 359.41 144.78) (xy 359.41 149.86)
 		)
 		(stroke
 			(width 0)
@@ -2414,7 +2414,7 @@
 	)
 	(wire
 		(pts
-			(xy 295.91 194.31) (xy 295.91 199.39)
+			(xy 331.47 187.96) (xy 331.47 193.04)
 		)
 		(stroke
 			(width 0)
@@ -2424,7 +2424,7 @@
 	)
 	(wire
 		(pts
-			(xy 295.91 186.69) (xy 295.91 189.23)
+			(xy 331.47 180.34) (xy 331.47 182.88)
 		)
 		(stroke
 			(width 0)
@@ -2464,7 +2464,7 @@
 	)
 	(wire
 		(pts
-			(xy 295.91 186.69) (xy 308.61 186.69)
+			(xy 331.47 180.34) (xy 344.17 180.34)
 		)
 		(stroke
 			(width 0)
@@ -2484,7 +2484,7 @@
 	)
 	(wire
 		(pts
-			(xy 265.43 156.21) (xy 265.43 151.13)
+			(xy 300.99 149.86) (xy 300.99 144.78)
 		)
 		(stroke
 			(width 0)
@@ -2504,7 +2504,7 @@
 	)
 	(wire
 		(pts
-			(xy 295.91 170.18) (xy 295.91 175.26)
+			(xy 331.47 163.83) (xy 331.47 168.91)
 		)
 		(stroke
 			(width 0)
@@ -2514,7 +2514,7 @@
 	)
 	(wire
 		(pts
-			(xy 265.43 151.13) (xy 295.91 151.13)
+			(xy 300.99 144.78) (xy 331.47 144.78)
 		)
 		(stroke
 			(width 0)
@@ -2524,7 +2524,7 @@
 	)
 	(wire
 		(pts
-			(xy 295.91 151.13) (xy 323.85 151.13)
+			(xy 331.47 144.78) (xy 359.41 144.78)
 		)
 		(stroke
 			(width 0)
@@ -2603,7 +2603,7 @@
 		(uuid "5e4c9914-655f-4422-a5e6-d24499ec6db2")
 	)
 	(label "GATE_DRIVE"
-		(at 311.15 161.29 180)
+		(at 346.71 154.94 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2633,7 +2633,7 @@
 		(uuid "86df0523-006c-41b1-8f33-d62b40788a25")
 	)
 	(label "GATE_DRIVE"
-		(at 252.73 161.29 180)
+		(at 288.29 154.94 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2643,7 +2643,7 @@
 		(uuid "8bdd76d1-10b6-4121-9a82-5ae5be23d8ef")
 	)
 	(label "ESTOP_FB"
-		(at 308.61 186.69 0)
+		(at 344.17 180.34 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2653,7 +2653,7 @@
 		(uuid "9373e6cf-d16e-4f03-b598-9ff828598168")
 	)
 	(label "GATE_DRIVE"
-		(at 283.21 161.29 180)
+		(at 318.77 154.94 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2664,7 +2664,7 @@
 	)
 	(hierarchical_label "48V_ESTOP"
 		(shape output)
-		(at 307.34 175.26 0)
+		(at 342.9 168.91 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2675,7 +2675,7 @@
 	)
 	(hierarchical_label "48V_MAIN"
 		(shape input)
-		(at 298.45 146.05 0)
+		(at 334.01 139.7 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2708,7 +2708,7 @@
 	)
 	(symbol
 		(lib_id "Transistor_FET:Q_NMOS_SGD")
-		(at 293.37 161.29 0)
+		(at 328.93 154.94 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2718,7 +2718,7 @@
 		(dnp no)
 		(uuid "0172be20-a82a-4072-bb35-3aa5c3e5053c")
 		(property "Reference" "Q404"
-			(at 296.672 157.226 0)
+			(at 332.232 150.876 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2729,7 +2729,7 @@
 			)
 		)
 		(property "Value" "ISC022N10NM6ATMA1"
-			(at 299.72 162.5599 0)
+			(at 335.28 156.2099 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2741,7 +2741,7 @@
 			)
 		)
 		(property "Footprint" "Package_SON:VSONP-8-1EP_5x6_P1.27mm"
-			(at 298.45 158.75 0)
+			(at 334.01 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2752,7 +2752,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.infineon.com/part/ISC022N10NM6"
-			(at 293.37 173.99 0)
+			(at 328.93 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2763,7 +2763,7 @@
 			)
 		)
 		(property "Description" "E-stop switch FET, 100 V 2.24 mOhm, 5x6"
-			(at 293.37 161.29 0)
+			(at 328.93 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2774,7 +2774,7 @@
 			)
 		)
 		(property "Sim.Device" "NMOS"
-			(at 293.37 178.435 0)
+			(at 328.93 172.085 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2785,7 +2785,7 @@
 			)
 		)
 		(property "Sim.Type" "VDMOS"
-			(at 293.37 180.34 0)
+			(at 328.93 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2796,7 +2796,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=S 2=G 3=D"
-			(at 293.37 176.53 0)
+			(at 328.93 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2807,7 +2807,7 @@
 			)
 		)
 		(property "LCSC" "C6061656"
-			(at 293.37 161.29 0)
+			(at 328.93 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2837,7 +2837,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 295.91 199.39 0)
+		(at 331.47 193.04 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2848,7 +2848,7 @@
 		(fields_autoplaced yes)
 		(uuid "1051b278-9a3c-4898-9458-eaaf14b7d7de")
 		(property "Reference" "#PWR0403"
-			(at 295.91 205.74 0)
+			(at 331.47 199.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2859,7 +2859,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 295.91 204.47 0)
+			(at 331.47 198.12 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2869,7 +2869,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 295.91 199.39 0)
+			(at 331.47 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2880,7 +2880,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 295.91 199.39 0)
+			(at 331.47 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2891,7 +2891,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 295.91 199.39 0)
+			(at 331.47 193.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3073,7 +3073,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small_US")
-		(at 255.27 161.29 90)
+		(at 290.83 154.94 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3083,7 +3083,7 @@
 		(dnp no)
 		(uuid "264206b6-c867-455a-a7af-b46c1372fd60")
 		(property "Reference" "R406"
-			(at 255.016 156.21 90)
+			(at 290.576 149.86 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3093,7 +3093,7 @@
 			)
 		)
 		(property "Value" "10"
-			(at 255.016 158.75 90)
+			(at 290.576 152.4 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3103,7 +3103,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 255.27 161.29 0)
+			(at 290.83 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3114,7 +3114,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 255.27 161.29 0)
+			(at 290.83 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3125,7 +3125,7 @@
 			)
 		)
 		(property "Description" "Resistor, small US symbol"
-			(at 255.27 161.29 0)
+			(at 290.83 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3311,7 +3311,7 @@
 	)
 	(symbol
 		(lib_id "Transistor_FET:Q_NMOS_SGD")
-		(at 262.89 161.29 0)
+		(at 298.45 154.94 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3321,7 +3321,7 @@
 		(dnp no)
 		(uuid "675037f3-a336-4fc1-873c-f8fa1fd6f599")
 		(property "Reference" "Q403"
-			(at 266.7 156.718 0)
+			(at 302.26 150.368 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3332,7 +3332,7 @@
 			)
 		)
 		(property "Value" "ISC022N10NM6ATMA1"
-			(at 269.494 148.59 0)
+			(at 305.054 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3343,7 +3343,7 @@
 			)
 		)
 		(property "Footprint" "Package_SON:VSONP-8-1EP_5x6_P1.27mm"
-			(at 267.97 158.75 0)
+			(at 303.53 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3354,7 +3354,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.infineon.com/part/ISC022N10NM6"
-			(at 262.89 173.99 0)
+			(at 298.45 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3365,7 +3365,7 @@
 			)
 		)
 		(property "Description" "E-stop switch FET, 100 V 2.24 mOhm, 5x6"
-			(at 262.89 161.29 0)
+			(at 298.45 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3376,7 +3376,7 @@
 			)
 		)
 		(property "Sim.Device" "NMOS"
-			(at 262.89 178.435 0)
+			(at 298.45 172.085 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3387,7 +3387,7 @@
 			)
 		)
 		(property "Sim.Type" "VDMOS"
-			(at 262.89 180.34 0)
+			(at 298.45 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3398,7 +3398,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=S 2=G 3=D"
-			(at 262.89 176.53 0)
+			(at 298.45 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3409,7 +3409,7 @@
 			)
 		)
 		(property "LCSC" "C6061656"
-			(at 262.89 161.29 0)
+			(at 298.45 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3439,7 +3439,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small_US")
-		(at 295.91 191.77 0)
+		(at 331.47 185.42 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3449,7 +3449,7 @@
 		(dnp no)
 		(uuid "6ac26d52-9a0c-457a-a666-7e705c1c8cc8")
 		(property "Reference" "R409"
-			(at 299.72 190.5 0)
+			(at 335.28 184.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3459,7 +3459,7 @@
 			)
 		)
 		(property "Value" "32.4k"
-			(at 299.72 193.04 0)
+			(at 335.28 186.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3469,7 +3469,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 295.91 191.77 0)
+			(at 331.47 185.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3480,7 +3480,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 295.91 191.77 0)
+			(at 331.47 185.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3491,7 +3491,7 @@
 			)
 		)
 		(property "Description" "Resistor, small US symbol"
-			(at 295.91 191.77 0)
+			(at 331.47 185.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3518,7 +3518,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small_US")
-		(at 295.91 181.61 0)
+		(at 331.47 175.26 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3528,7 +3528,7 @@
 		(dnp no)
 		(uuid "7aaf852e-d6a2-4c0d-9ea0-9c83be06930c")
 		(property "Reference" "R408"
-			(at 299.72 180.34 0)
+			(at 335.28 173.99 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3538,7 +3538,7 @@
 			)
 		)
 		(property "Value" "470k"
-			(at 299.72 182.88 0)
+			(at 335.28 176.53 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3548,7 +3548,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 295.91 181.61 0)
+			(at 331.47 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3559,7 +3559,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 295.91 181.61 0)
+			(at 331.47 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3570,7 +3570,7 @@
 			)
 		)
 		(property "Description" "Resistor, small US symbol"
-			(at 295.91 181.61 0)
+			(at 331.47 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3597,7 +3597,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small_US")
-		(at 313.69 161.29 90)
+		(at 349.25 154.94 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3607,7 +3607,7 @@
 		(dnp no)
 		(uuid "7d451deb-64f7-4567-bf5a-14d853f3e1b6")
 		(property "Reference" "R405"
-			(at 313.436 156.21 90)
+			(at 348.996 149.86 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3617,7 +3617,7 @@
 			)
 		)
 		(property "Value" "10"
-			(at 313.436 158.75 90)
+			(at 348.996 152.4 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3627,7 +3627,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 313.69 161.29 0)
+			(at 349.25 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3638,7 +3638,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 313.69 161.29 0)
+			(at 349.25 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3649,7 +3649,7 @@
 			)
 		)
 		(property "Description" "Resistor, small US symbol"
-			(at 313.69 161.29 0)
+			(at 349.25 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3928,7 +3928,7 @@
 	)
 	(symbol
 		(lib_id "Device:D_Zener")
-		(at 289.56 186.69 180)
+		(at 325.12 180.34 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3938,7 +3938,7 @@
 		(dnp no)
 		(uuid "be8080ce-ad1e-407b-9348-8864ab80b503")
 		(property "Reference" "D401"
-			(at 280.924 181.864 0)
+			(at 316.484 175.514 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3948,7 +3948,7 @@
 			)
 		)
 		(property "Value" "3.3V Zener"
-			(at 280.924 184.404 0)
+			(at 316.484 178.054 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3958,7 +3958,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 289.56 186.69 0)
+			(at 325.12 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3969,7 +3969,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 289.56 186.69 0)
+			(at 325.12 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3980,7 +3980,7 @@
 			)
 		)
 		(property "Description" "Zener diode"
-			(at 289.56 186.69 0)
+			(at 325.12 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4085,7 +4085,7 @@
 	)
 	(symbol
 		(lib_id "Transistor_FET:Q_NMOS_SGD")
-		(at 321.31 161.29 0)
+		(at 356.87 154.94 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4095,7 +4095,7 @@
 		(dnp no)
 		(uuid "c74210cd-7bc6-4f44-bba4-bed6424a3d48")
 		(property "Reference" "Q405"
-			(at 324.866 157.48 0)
+			(at 360.426 151.13 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4106,7 +4106,7 @@
 			)
 		)
 		(property "Value" "ISC022N10NM6ATMA1"
-			(at 327.66 162.5599 0)
+			(at 363.22 156.2099 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4118,7 +4118,7 @@
 			)
 		)
 		(property "Footprint" "Package_SON:VSONP-8-1EP_5x6_P1.27mm"
-			(at 326.39 158.75 0)
+			(at 361.95 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4129,7 +4129,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.infineon.com/part/ISC022N10NM6"
-			(at 321.31 173.99 0)
+			(at 356.87 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4140,7 +4140,7 @@
 			)
 		)
 		(property "Description" "E-stop switch FET, 100 V 2.24 mOhm, 5x6"
-			(at 321.31 161.29 0)
+			(at 356.87 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4151,7 +4151,7 @@
 			)
 		)
 		(property "Sim.Device" "NMOS"
-			(at 321.31 178.435 0)
+			(at 356.87 172.085 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4162,7 +4162,7 @@
 			)
 		)
 		(property "Sim.Type" "VDMOS"
-			(at 321.31 180.34 0)
+			(at 356.87 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4173,7 +4173,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=S 2=G 3=D"
-			(at 321.31 176.53 0)
+			(at 356.87 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4184,7 +4184,7 @@
 			)
 		)
 		(property "LCSC" "C6061656"
-			(at 321.31 161.29 0)
+			(at 356.87 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4214,7 +4214,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small_US")
-		(at 285.75 161.29 90)
+		(at 321.31 154.94 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4224,7 +4224,7 @@
 		(dnp no)
 		(uuid "ca207398-5c2e-4dca-8054-00907428db54")
 		(property "Reference" "R404"
-			(at 285.496 156.21 90)
+			(at 321.056 149.86 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4234,7 +4234,7 @@
 			)
 		)
 		(property "Value" "10"
-			(at 285.496 158.75 90)
+			(at 321.056 152.4 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4244,7 +4244,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 285.75 161.29 0)
+			(at 321.31 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4255,7 +4255,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 285.75 161.29 0)
+			(at 321.31 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4266,7 +4266,7 @@
 			)
 		)
 		(property "Description" "Resistor, small US symbol"
-			(at 285.75 161.29 0)
+			(at 321.31 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4610,7 +4610,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 283.21 190.5 0)
+		(at 318.77 184.15 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4621,7 +4621,7 @@
 		(fields_autoplaced yes)
 		(uuid "f817590b-4b44-40ec-870f-db7170182e76")
 		(property "Reference" "#PWR0404"
-			(at 283.21 196.85 0)
+			(at 318.77 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4632,7 +4632,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 283.21 195.58 0)
+			(at 318.77 189.23 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4642,7 +4642,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 283.21 190.5 0)
+			(at 318.77 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4653,7 +4653,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 283.21 190.5 0)
+			(at 318.77 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4664,7 +4664,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 283.21 190.5 0)
+			(at 318.77 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
