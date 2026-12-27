@@ -2380,6 +2380,10 @@
 		(color 0 0 0 0)
 		(uuid "e40f1c21-2eaa-495a-93a5-dc25535ab362")
 	)
+	(no_connect
+		(at 167.64 119.38)
+		(uuid "a6629004-12c5-46be-88e6-33b88570e98a")
+	)
 	(wire
 		(pts
 			(xy 167.64 121.92) (xy 177.8 121.92)
@@ -2442,7 +2446,7 @@
 	)
 	(wire
 		(pts
-			(xy 256.54 113.03) (xy 261.62 113.03)
+			(xy 240.03 111.76) (xy 245.11 111.76)
 		)
 		(stroke
 			(width 0)
@@ -2522,7 +2526,7 @@
 	)
 	(wire
 		(pts
-			(xy 261.62 115.57) (xy 257.81 115.57)
+			(xy 245.11 114.3) (xy 241.3 114.3)
 		)
 		(stroke
 			(width 0)
@@ -2612,7 +2616,7 @@
 	)
 	(wire
 		(pts
-			(xy 257.81 115.57) (xy 257.81 119.38)
+			(xy 241.3 114.3) (xy 241.3 118.11)
 		)
 		(stroke
 			(width 0)
@@ -3191,7 +3195,7 @@
 		(uuid "afe2aab0-2cb6-4299-bf7d-d8eb782b8e49")
 	)
 	(label "48V_OUT"
-		(at 256.54 113.03 180)
+		(at 240.03 111.76 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4217,7 +4221,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 257.81 119.38 0)
+		(at 241.3 118.11 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4228,7 +4232,7 @@
 		(fields_autoplaced yes)
 		(uuid "44ad6e02-e5a9-4a3d-a378-c2533583f88a")
 		(property "Reference" "#PWR0601"
-			(at 257.81 125.73 0)
+			(at 241.3 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4239,7 +4243,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 257.81 124.46 0)
+			(at 241.3 123.19 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4249,7 +4253,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 257.81 119.38 0)
+			(at 241.3 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4260,7 +4264,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 257.81 119.38 0)
+			(at 241.3 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4271,7 +4275,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 257.81 119.38 0)
+			(at 241.3 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5643,7 +5647,7 @@
 	)
 	(symbol
 		(lib_id "Symbols:Conn_01x02_PinSwapped")
-		(at 266.7 113.03 0)
+		(at 250.19 111.76 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5653,7 +5657,7 @@
 		(dnp no)
 		(uuid "ea553592-8a17-41bc-9b58-6410e123498d")
 		(property "Reference" "J601"
-			(at 269.24 113.3855 0)
+			(at 252.73 112.1155 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5664,7 +5668,7 @@
 			)
 		)
 		(property "Value" "Compute Out"
-			(at 269.24 115.9255 0)
+			(at 252.73 114.6555 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5675,7 +5679,7 @@
 			)
 		)
 		(property "Footprint" "Connector_AMASS:AMASS_XT30PW-F_1x02_P2.50mm_Horizontal"
-			(at 266.7 113.03 0)
+			(at 250.19 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5686,7 +5690,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2312181139_Changzhou-Amass-Elec-XT30PW-F20-G-Y_C2913282.pdf"
-			(at 266.7 113.03 0)
+			(at 250.19 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5697,7 +5701,7 @@
 			)
 		)
 		(property "Description" "Compute output, XT30 (pin 2 = +, pin 1 = PGND)"
-			(at 266.7 113.03 0)
+			(at 250.19 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5708,7 +5712,7 @@
 			)
 		)
 		(property "LCSC" "C30170176"
-			(at 266.7 113.03 0)
+			(at 250.19 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
